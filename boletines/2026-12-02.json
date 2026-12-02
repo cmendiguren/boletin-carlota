@@ -1,0 +1,341 @@
+{
+  "fecha": "2026-12-02",
+  "titulo": "Boletín Carlota – miércoles 2 de diciembre de 2026",
+  "ejemplo": false,
+  "generado": "2026-12-02T07:25:00+01:00",
+  "semaforo": {
+    "nivel": "amarillo",
+    "motivo": "Sin focos nuevos en el País Vasco ni en Navarra, pero la zona sigue con circulación de lengua azul esta temporada y desde mañana, 3 de diciembre, rigen nuevas restricciones por gripe aviar que afectan a la presencia de aves en ferias."
+  },
+  "destacados": [
+    "La subasta Global Dairy Trade de ayer cae un 3,6 % (4.020 $/t), la primera bajada desde septiembre: mantequilla −6,1 % y leche entera en polvo −5,2 %.",
+    "Foco de carbunco bacteriano (ántrax) en una granja de vacuno de leche de Añora (Córdoba): 7 vacas muertas de 185; explotación inmovilizada y vacunación de las relacionadas.",
+    "Gripe aviar: desde mañana se prohíbe criar aves de corral al aire libre en casi 1.000 municipios de riesgo y se restringen las aves en ferias y concentraciones."
+  ],
+  "margen": {
+    "tendencia": "empeora",
+    "texto": "El maíz sigue subiendo en París (272,75 €/t en marzo, +2) y el trigo se mantiene por encima de 240, mientras la subasta láctea mundial baja un 3,6 %: menos margen para nuevas subidas del precio de la leche en enero y pienso más caro."
+  },
+  "precios": [
+    {
+      "producto": "Leche de vaca, nuevos contratos desde el 1 de diciembre (Galicia)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: +1 a +2 c/l (Entrepinares +2; Lactalis +1,5; Capsa +1 más primas por volumen; Inleit +1 (contrato de 9 meses))",
+      "fecha": "25 nov 2026",
+      "fuente": "Campo Galego",
+      "url": "https://www.campogalego.es/la-inestabilidad-y-la-incertidumbre-recobran-protagonismo-en-la-contratacion-de-la-leche/"
+    },
+    {
+      "producto": "Leche de vaca en origen, media España (MAPA, declaraciones)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,474 €/l en septiembre (0,469 en agosto; 0,541 en enero); 8.395 ganaderos con entregas",
+      "fecha": "septiembre 2026 (publicado el 18 nov)",
+      "fuente": "eDairyNews (datos del MAPA)",
+      "url": "https://es.edairynews.com/espana-produce-mas-leche-pero-pierde-ganaderos-en-las-tres-especies/"
+    },
+    {
+      "producto": "Leche de vaca en origen, País Vasco (media declarada)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,502 €/l (septiembre)",
+      "fecha": "septiembre 2026 (publicado el 3 nov)",
+      "fuente": "Vaca Pinta",
+      "url": "https://vacapinta.com/es/mercados/el-precio-medio-de-la-leche-en-espana-repunta-y-al.html"
+    },
+    {
+      "producto": "Global Dairy Trade: índice (evento 417)",
+      "valor": "4.020 USD/t (precio medio)",
+      "variacion": "−3,6 % (primera bajada desde septiembre); 36.500 t vendidas a 154 compradores",
+      "fecha": "1 dic 2026",
+      "fuente": "eDairyNews",
+      "url": "https://en.edairynews.com/global-dairy-trade-index-falls-3-6-as-butter-and-whole-milk-powder-slide"
+    },
+    {
+      "producto": "GDT: mantequilla / leche entera en polvo / leche desnatada en polvo / cheddar",
+      "valor": "3.946 / 3.855 / 4.160 / 3.969 USD/t",
+      "variacion": "−6,1 % / −5,2 % / −0,8 % / +4,1 % (grasa anhidra −2,7 %; mozzarella +1,0 %)",
+      "fecha": "1 dic 2026",
+      "fuente": "IndexBox (USDA AMS / GDT)",
+      "url": "https://www.indexbox.io/blog/global-dairy-trade-event-417-butter-falls-61-as-cheddar-and-buttermilk-powder-gain/"
+    },
+    {
+      "producto": "Mantequilla / leche desnatada en polvo / leche entera en polvo / cheddar, UE",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 408 / 359 / 388 / 321 €/100 kg; futuros EEX de mantequilla (dic) 3.813 €/t sin cambios el 27 nov",
+      "fecha": "semana al 22 nov 2026 (informe del 27 nov)",
+      "fuente": "IndexBox (Observatorio del Mercado Lácteo de la UE); CMB News (EEX)",
+      "url": "https://www.indexbox.io/blog/eu-dairy-commodity-prices-mixed-in-late-november-2026/"
+    },
+    {
+      "producto": "Futuros Euronext: trigo (dic / mar) y maíz (mar / jun)",
+      "valor": "245,00 / 240,75 y 272,75 / 267,00 €/t",
+      "variacion": "trigo −1,25 / +0,50; maíz +2,00 / +3,00 en el día",
+      "fecha": "30 nov 2026 (cierre)",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/precios-trigo-maiz-colza-euronext-paris-30-noviembre-2026"
+    },
+    {
+      "producto": "Trigo / cebada / maíz, Lonja de Salamanca",
+      "valor": "242 / 233 / 244 €/t",
+      "variacion": "trigo +5, maíz +1; paja 80 €/t (=)",
+      "fecha": "30 nov 2026",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/lonja-salamanca-30-noviembre-2026-trigo-anojos-lechazos"
+    },
+    {
+      "producto": "Trigo pienso / cebada / maíz, Lonja de León",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 230 / 226 / 252 €/t",
+      "fecha": "26 nov 2026",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/precios-agrarios-23-27-noviembre-2026-porcino-cereales-vacuno"
+    },
+    {
+      "producto": "Maíz nacional / cebada / trigo pienso, Lonja del Ebro",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 252 / 238 / 255 €/t; alfalfa en balas de 1.ª 280 €/t",
+      "fecha": "16 nov 2026",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/?p=204433"
+    },
+    {
+      "producto": "Harina de soja 47 %, Barcelona",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 430 €/t",
+      "fecha": "3 nov 2026",
+      "fuente": "3tres3",
+      "url": "https://www.3tres3.com/precios-materias-primas/harina-soja-47-origen-espana-barcelona_1-soj"
+    },
+    {
+      "producto": "Gasóleo B (agrícola), media España",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 1,591 €/l (Álava 1,634, Bizkaia 1,697, Gipuzkoa 1,689, Navarra 1,535)",
+      "fecha": "29 nov 2026",
+      "fuente": "Precios del Campo (MITECO)",
+      "url": "https://preciosdelcampo.es/gasoleo-agricola/"
+    },
+    {
+      "producto": "Euríbor 12 meses",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 3,351 %",
+      "fecha": "25 nov 2026",
+      "fuente": "HelpMyCash",
+      "url": "https://www.helpmycash.com/hipotecas/euribor-actual/"
+    },
+    {
+      "producto": "Euro / dólar",
+      "valor": "sin actualización hoy",
+      "variacion": "último cierre conocido 1,0957 (27 nov); Agronews usa 1,0894 en sus conversiones del 30 nov",
+      "fecha": "30 nov 2026",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/precios-trigo-maiz-colza-euronext-paris-30-noviembre-2026"
+    },
+    {
+      "producto": "Urea / UAN (media mensual)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 957,5 / 1.464,7 USD/t N",
+      "fecha": "octubre 2026 (publicado el 17 nov)",
+      "fuente": "Agrodigital (AMIS/CRU)",
+      "url": "https://www.agrodigital.com/2026/11/17/precios-fertilizantes/"
+    }
+  ],
+  "secciones": [
+    {
+      "id": "sanidad",
+      "titulo": "Sanidad animal",
+      "items": [
+        {
+          "titular": "Lengua azul: sin informe nuevo del MAPA; País Vasco y Navarra siguen con circulación esta temporada",
+          "ambito": "local",
+          "resumen": "El último informe (26 de noviembre) añadió focos en Sevilla, Barcelona y Málaga, ninguno en la zona. El País Vasco y Navarra siguen en la lista de comunidades con circulación en 2026-2027.",
+          "detalle": "En ese informe hubo un foco de serotipo 3 en ovino en Sevilla y dos en fauna silvestre (serotipo 3 en Barcelona y 8 en Málaga). No hemos encontrado actualización posterior. Qué puede significar: el frío reduce la actividad del Culicoides, pero hay que mantener la vacunación y comprobar el estado vacunal antes de mover animales.",
+          "soloLargo": true,
+          "afectaMiZona": true,
+          "fecha": "2026-11-27",
+          "fuente": "Agronews Castilla y León (datos del MAPA)",
+          "url": "https://www.agronewscastillayleon.com/lengua-azul-espana-nuevos-focos-noviembre-2026"
+        },
+        {
+          "titular": "Carbunco bacteriano en una granja de vacuno de leche de Córdoba: 7 vacas muertas",
+          "ambito": "España",
+          "resumen": "El MAPA informó ayer de un foco de ántrax (Bacillus anthracis) en una explotación de leche de Añora (Córdoba) con 185 bovinos, de los que han muerto 7. La granja está inmovilizada y se vacuna a los animales relacionados.",
+          "detalle": "Diagnóstico confirmado por cultivo y PCR en el Laboratorio Central de Sanidad Animal de Santa Fe (Granada). Medidas: inmovilización, encuesta epidemiológica, control oficial de la leche, gestión de cadáveres con bioseguridad, desinfección de instalaciones y de los vehículos de pienso y unifeed, control de explotaciones vecinas y vacunación de las relacionadas. La inmovilización se levantará 20 días después de vacunar, con 15 días sin casos nuevos. Qué puede significar: es un caso aislado y lejos de la zona, pero recuerda que ante muertes súbitas con sangrado por orificios no se debe abrir el cadáver y hay que avisar al veterinario oficial.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-01",
+          "fuente": "Agronews Castilla y León (comunicado del MAPA)",
+          "url": "https://www.agronewscastillayleon.com/carbunco-bacteridiano-cordoba-anora-2026"
+        },
+        {
+          "titular": "Gripe aviar: desde mañana, aves de corral confinadas en zonas de riesgo y restricciones en ferias",
+          "ambito": "España",
+          "resumen": "A partir del jueves 3 de diciembre se prohíbe criar aves de corral al aire libre en las zonas de especial riesgo y vigilancia (casi 1.000 municipios) y se restringe su presencia en ferias, muestras y fiestas, salvo evaluación de riesgo favorable de la comunidad.",
+          "detalle": "También se prohíbe usar aves acuáticas como reclamo, criar patos y gansos con otras aves y darles agua de depósitos accesibles a aves silvestres. En la UE van 45 focos en aves de corral y 413 en silvestres desde el 1 de julio; en España, uno en silvestres y ninguno en granjas (datos al 24 nov). En Euskadi se confirmó en noviembre un caso en un ave silvestre en Portugalete. Qué puede significar: en las ferias de esta semana (Durango, Gordexola…) puede limitarse la exposición de aves; el vacuno no está afectado, pero conviene reforzar que las aves silvestres no accedan al pienso ni al agua de las vacas.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-01",
+          "fuente": "Consalud; El Debate",
+          "url": "https://www.consalud.es/animalcare/salud-animal/la-gripe-aviar-eleva-el-riesgo-en-espana-agricultura-endurece-las-medidas-de-bioseguridad-en-las-explotaciones.html"
+        }
+      ]
+    },
+    {
+      "id": "ganadero",
+      "titulo": "Sector ganadero",
+      "items": [
+        {
+          "titular": "Global Dairy Trade cae un 3,6 %: primera bajada desde septiembre",
+          "ambito": "mundo",
+          "resumen": "En la subasta de ayer (evento 417) el índice bajó un 3,6 %, hasta un precio medio de 4.020 $/t. Caen la mantequilla (−6,1 %) y la leche entera en polvo (−5,2 %); sube el cheddar (+4,1 %).",
+          "detalle": "Se vendieron unas 36.500 t a 154 compradores, para entregas de enero a junio de 2027. La desnatada en polvo apenas se mueve (−0,8 %, 4.160 $/t) y la grasa anhidra baja un 2,7 %. En Europa, la mantequilla seguía firme (408 €/100 kg en la semana al 22 nov) y los futuros EEX de diciembre estaban planos (3.813 €/t). Qué puede significar: la caída de la grasa en el mercado mundial resta argumentos a nuevas subidas del precio en origen en enero; las industrias que han subido 1–2 c/l en diciembre pueden frenar ahí.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-01",
+          "fuente": "eDairyNews; IndexBox",
+          "url": "https://en.edairynews.com/global-dairy-trade-index-falls-3-6-as-butter-and-whole-milk-powder-slide"
+        },
+        {
+          "titular": "Cantabria: UGAM-COAG pide sanciones por leche importada a precios muy bajos durante la renovación de contratos",
+          "ambito": "España",
+          "resumen": "La organización pide a la AICA inspecciones de oficio, porque teme que las industrias usen compras puntuales de leche importada (hasta 0,10 €/l, según la Xunta) para bajar sus ofertas.",
+          "detalle": "La Xunta abrió 82 actas de inspección en Galicia por contratos sin cláusulas obligatorias, sin registrar o con precios modificados; no son sanciones firmes. El coste medio de producción estimado por el Ministerio para el segundo trimestre de 2026 es de 40,9 c/l. Qué puede significar: en la cornisa cantábrica se están renovando contratos; conviene que el ganadero revise que el suyo esté registrado y que el precio cubra costes, como exige la Ley de la Cadena.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-11-27",
+          "fuente": "eDairyNews",
+          "url": "https://es.edairynews.com/cantabria-sanciones-por-la-leche-importada/"
+        }
+      ]
+    },
+    {
+      "id": "agrario",
+      "titulo": "Agrario",
+      "items": [
+        {
+          "titular": "El maíz sigue subiendo en París (272,75 €/t) y el trigo se mueve en torno a 245",
+          "ambito": "UE",
+          "resumen": "El lunes 30 en Euronext, el maíz de marzo ganó 2 € (272,75 €/t) y el de junio 3 € (267); el trigo de diciembre cedió 1,25 € (245) tras tocar el de marzo su máximo desde el 20 de octubre.",
+          "detalle": "Sostuvo al trigo la ampliación de la licitación de Pakistán a 1,5 millones de t; lo frenaron la caída de Chicago, la noticia de una ruta ferroviaria de Ucrania hacia los puertos del Báltico y la propuesta de alto el fuego en el mar Negro. Rusia ofrece trigo del Báltico a 247 $/t FOB. En España, la Lonja de Salamanca sube el trigo 5 € (242 €/t) y el maíz 1 € (244). Qué puede significar: el maíz para pienso sigue en máximos de la campaña; tiene sentido cerrar coberturas para el primer trimestre si el precio encaja en la ración.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-01",
+          "fuente": "Agronews Castilla y León",
+          "url": "https://www.agronewscastillayleon.com/precios-trigo-maiz-colza-euronext-paris-30-noviembre-2026"
+        }
+      ]
+    },
+    {
+      "id": "geopolitica",
+      "titulo": "Geopolítica",
+      "items": [
+        {
+          "titular": "Ucrania busca rutas alternativas para su grano y se habla de alto el fuego en el mar Negro",
+          "ambito": "mundo",
+          "resumen": "El mercado del 30 de noviembre recogió una nueva ruta ferroviaria de Ucrania por Bielorrusia hacia puertos del Báltico y una propuesta de alto el fuego en el mar Negro, que frenaron la subida del trigo.",
+          "detalle": "Es una actualización respecto al ataque a Odesa de la semana pasada, que había empujado el cereal al alza. Mañana, 3 de diciembre, se reúne el primer Consejo Comercial UE-Mercosur. Qué puede significar: si se consolida una tregua marítima, el trigo y el maíz podrían perder parte de la prima de riesgo; mientras no se concrete, el pienso sigue caro.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-01",
+          "fuente": "Agronews Castilla y León",
+          "url": "https://www.agronewscastillayleon.com/precios-trigo-maiz-colza-euronext-paris-30-noviembre-2026"
+        }
+      ]
+    },
+    {
+      "id": "rentabilidad",
+      "titulo": "Rentabilidad",
+      "items": [
+        {
+          "titular": "Sin novedades relevantes hoy",
+          "ambito": "España",
+          "resumen": "No hay datos nuevos de gasóleo agrícola, euríbor ni fertilizantes. El último gasóleo B conocido es 1,591 €/l de media (29 nov), con Navarra a 1,535.",
+          "detalle": "Con el maíz en máximos y la subasta láctea mundial bajando, el margen leche-alimentación se estrecha. Recordatorio: desde el 1 de diciembre se pagan las ayudas asociadas a la vaca de leche de la PAC 2026.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-11-29",
+          "fuente": "Precios del Campo (MITECO)",
+          "url": "https://preciosdelcampo.es/gasoleo-agricola/"
+        }
+      ]
+    }
+  ],
+  "anguloComercial": [
+    "La subasta mundial baja (−3,6 %) y el maíz sube: buen momento para hablar de eficiencia alimentaria (litros por kilo de materia seca) en lugar de esperar más subidas del precio de la leche.",
+    "Aprovecha el caso de carbunco en Córdoba para repasar con el ganadero qué hacer ante una muerte súbita (no abrir el cadáver, avisar al veterinario) y la bioseguridad de camiones de pienso y unifeed.",
+    "Con la gripe aviar, recuerda proteger silos, comederos y bebederos de aves silvestres (estorninos, palomas): además de riesgo sanitario, se comen pienso.",
+    "Si un cliente renueva contrato de leche, pregúntale si está registrado y si el precio cubre costes: es una buena entrada para hablar de grasa, proteína y calidad."
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-03",
+      "evento": "Entran en vigor las medidas contra la gripe aviar (confinamiento de aves en zonas de riesgo y restricciones en ferias); primer Consejo Comercial UE-Mercosur",
+      "lugar": "España / —",
+      "url": "https://www.eldebate.com/campo-y-caza/20261130/gobierno-vuelve-prohibir-cria-gallinas-aire-libre-casi-1000-municipios_487012.html"
+    },
+    {
+      "fecha": "hacia el 1 dic",
+      "evento": "Propuesta provisional de las ayudas extraordinarias vascas (36 €/vaca de leche de más de 24 meses); después, 10 días hábiles para aceptar o alegar",
+      "lugar": "País Vasco",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/11/2604727a.pdf"
+    },
+    {
+      "fecha": "2026-12-04/08",
+      "evento": "Feria de Durango",
+      "lugar": "Durango (Bizkaia)",
+      "url": "https://www.euskadi.eus/contenidos/informacion/ferias_locales2026/es_agripes/adjuntos/Ferias_locales_2026.pdf"
+    },
+    {
+      "fecha": "2026-12-05",
+      "evento": "Exposición de ganado en Mendaro; ferias de Gernika, Oiartzun y Mundaka",
+      "lugar": "Gipuzkoa y Bizkaia",
+      "url": "https://www.euskadi.eus/contenidos/informacion/ferias_locales2026/es_agripes/adjuntos/Ferias_locales_2026.pdf"
+    },
+    {
+      "fecha": "2026-12-06",
+      "evento": "Feria de San Andrés y la Inmaculada de Gordexola, con frisonas; ferias de Atxondo, Izurtza, Plentzia, Altzo y Errezil",
+      "lugar": "Bizkaia y Gipuzkoa",
+      "url": "https://www.euskadi.eus/contenidos/informacion/ferias_locales2026/es_agripes/adjuntos/Ferias_locales_2026.pdf"
+    },
+    {
+      "fecha": "2026-12-08",
+      "evento": "Global Dairy Trade Pulse 123",
+      "lugar": "En línea",
+      "url": "https://www.globaldairytrade.info/en/gdt-events/calendar/"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "La Comisión Europea prevé presentar la propuesta sobre jaulas para gallinas ponedoras",
+      "lugar": "Bruselas",
+      "url": "https://www.moncloa.com/2026/11/25/prohibicion-jaulas-ue-tribunal-general-3474300"
+    },
+    {
+      "fecha": "2026-12-10",
+      "evento": "Jornada técnica de NEIKER sobre innovación y manejo del cultivo de la patata (8:30–12:00)",
+      "lugar": "Álava",
+      "url": "https://www.uaga.eus/noticias/"
+    },
+    {
+      "fecha": "2026-12-10",
+      "evento": "Nueva acción anunciada por agricultores polacos en la frontera con Ucrania",
+      "lugar": "Polonia",
+      "url": "https://www.reussir.fr/articles/marche-des-cereales-du-27-novembre-2026-prix-du-ble-et-du-mais-en-hausse-portes-par-la"
+    },
+    {
+      "fecha": "2026-12-15",
+      "evento": "Subasta Global Dairy Trade (evento 418)",
+      "lugar": "En línea",
+      "url": "https://www.globaldairytrade.info/en/gdt-events/calendar/"
+    },
+    {
+      "fecha": "2026-12-17/18",
+      "evento": "Consejo Europeo sobre el presupuesto 2028-2034 (PAC); movilización agraria anunciada el día 17",
+      "lugar": "Bruselas",
+      "url": "https://www.moncloa.com/2026/11/26/consejo-europeo-presupuesto-defensa-ue-3475499"
+    },
+    {
+      "fecha": "hasta el 22 dic",
+      "evento": "Ayudas de Navarra a inversiones agrarias con objetivo ambiental (plazo ampliado)",
+      "lugar": "Navarra",
+      "url": "https://theofficer.es/navarra-amplia-hasta-el-22-de-diciembre-el-plazo-de-ayudas-a-inversiones-agrarias/"
+    }
+  ]
+}
