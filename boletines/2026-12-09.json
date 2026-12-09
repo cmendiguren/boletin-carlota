@@ -1,0 +1,310 @@
+{
+  "fecha": "2026-12-09",
+  "titulo": "Boletín Carlota – miércoles 9 de diciembre de 2026",
+  "ejemplo": false,
+  "generado": "2026-12-09T07:30:00+01:00",
+  "semaforo": {
+    "nivel": "amarillo",
+    "motivo": "Sin focos nuevos en el País Vasco ni en Navarra, pero ambas siguen en zona de circulación de lengua azul, Euskadi vigila los mosquitos transmisores tras el caso de Shamonda en Gipuzkoa y siguen las restricciones por gripe aviar."
+  },
+  "destacados": [
+    "Shamonda: el Gobierno Vasco vigila los mosquitos transmisores en Aia y Vitoria; no hay protocolo específico ni ayudas por pérdidas.",
+    "Ormuz: Irán dice que cinco petroleros chocaron con minas; el Brent sube a 90,75 $, aunque el gasóleo agrícola en Navarra ya baja de 1,50 €/l.",
+    "UAGN se suma el sábado 12 a la marcha en Pamplona contra los costes y los nuevos peajes."
+  ],
+  "margen": {
+    "tendencia": "se mantiene",
+    "texto": "El gasóleo y el euríbor bajan un poco, pero el Brent repunta, los lácteos siguen flojos en el mercado mundial y la leche no tiene dato nuevo. El margen sigue muy justo."
+  },
+  "precios": [
+    {
+      "producto": "Leche de vaca en origen, media España (FEGA/MAPA, declaraciones)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,484 €/l en octubre. Por comunidades: Galicia 0,462, Asturias 0,492, Castilla y León 0,501",
+      "fecha": "octubre 2026 (publicado el 7 dic)",
+      "fuente": "PressDigital (Europa Press, datos FEGA)",
+      "url": "https://www.pressdigital.es/articulo/economia/2026-12-07/6123819-ganaderos-lacteos-gallegos-siguen-como-peor-pagados-espana-pese-aumento-octubre"
+    },
+    {
+      "producto": "Leche de vaca en origen, País Vasco (media declarada)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,502 €/l (septiembre)",
+      "fecha": "septiembre 2026 (citado el 3 dic)",
+      "fuente": "AgroCLM (MAPA)",
+      "url": "https://www.agroclm.com/2026/12/03/el-precio-medio-en-origen-de-la-leche-de-vaca-ha-caido-un-114-por-ciento-en-el-ultimo-ano/"
+    },
+    {
+      "producto": "Coste de la ración de vacuno de leche (estimación MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 314,84 €/t, +15,9 % en un año",
+      "fecha": "dato citado el 3–4 dic 2026",
+      "fuente": "AgroCLM (MAPA)",
+      "url": "https://www.agroclm.com/2026/12/03/el-precio-medio-en-origen-de-la-leche-de-vaca-ha-caido-un-114-por-ciento-en-el-ultimo-ano/"
+    },
+    {
+      "producto": "Mantequilla / leche en polvo desnatada / leche en polvo entera, UE",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 400 / 365 / 388 €/100 kg (mantequilla −1,0 %, desnatada +3,7 %, entera +0,4 % en cuatro semanas)",
+      "fecha": "primera semana de diciembre (publicado el 3 dic)",
+      "fuente": "Campo Galego",
+      "url": "https://www.campogalego.es/ultimos-precios-de-los-productos-lacteos-subida-de-la-leche-en-polvo-y-del-queso-y-bajada-de-la-mantequilla/"
+    },
+    {
+      "producto": "Fonterra (contratos GDT a plazo): leche en polvo entera / desnatada",
+      "valor": "3.805 / 4.150 USD/t",
+      "variacion": "−5,5 % / −0,8 % en la semana; último índice GDT: −3,6 % (1 dic). Sin resultados publicados del GDT Pulse de ayer",
+      "fecha": "semana hasta el 4 dic 2026 (publicado el 7 dic)",
+      "fuente": "HighGround Dairy",
+      "url": "https://www.highgrounddairy.com/monday-morning-huddle-7-december-2026/"
+    },
+    {
+      "producto": "Futuros: trigo París (diciembre) / maíz París (marzo)",
+      "valor": "242,00 / 267,50 €/t",
+      "variacion": "en la semana: trigo −4,25 (−1,7 %), maíz −3,25 (−1,2 %); trigo de Chicago +7,7 %",
+      "fecha": "semana del 30 nov al 4 dic 2026 (publicado el 6 dic)",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/precios-mundiales-cereal-trigo-maiz-chicago-paris-diciembre-2026"
+    },
+    {
+      "producto": "Maíz / cebada / trigo pienso, Lonja del Ebro",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 254 / 243 / 261 €/t (+1 / +3 / +3); sin sesión nueva publicada",
+      "fecha": "sesión del 30 nov",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/lonja-ebro-precios-semana-49-2026"
+    },
+    {
+      "producto": "Alfalfa deshidratada, Lonja del Ebro (gránulo ≥16 % / pacas extra)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 240 / 310 €/t (+5 / +5); alfalfa en rama de primera, 180",
+      "fecha": "sesión del 30 nov",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/lonja-ebro-precios-semana-49-2026"
+    },
+    {
+      "producto": "Harina de soja, Róterdam / CBOT",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 427 €/t Róterdam FOB (25 nov). Soja en grano en Chicago (enero): 426,72 €/t, +0,2 % en la semana (4 dic)",
+      "fecha": "25 nov / 4 dic 2026",
+      "fuente": "CMB News; Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/precios-mundiales-cereal-trigo-maiz-chicago-paris-diciembre-2026"
+    },
+    {
+      "producto": "Gasóleo B (agrícola), media España",
+      "valor": "1,556 €/l",
+      "variacion": "−0,2 céntimos frente al dato de ayer (1,558). Álava 1,592, Bizkaia 1,627, Gipuzkoa 1,646, Navarra 1,498",
+      "fecha": "8 dic 2026",
+      "fuente": "Precios del Campo (MITECO)",
+      "url": "https://preciosdelcampo.es/gasoleo-agricola/"
+    },
+    {
+      "producto": "Petróleo Brent (febrero)",
+      "valor": "90,75 USD/barril",
+      "variacion": "+1,34 % (desde 89,55) tras nuevos incidentes con minas en Ormuz",
+      "fecha": "8 dic 2026",
+      "fuente": "Infobae (EFE)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/08/el-barril-de-crudo-brent-sube-un-134-hasta-9075-dolares-tras-nuevos-ataques-en-ormuz/"
+    },
+    {
+      "producto": "Euríbor 12 meses",
+      "valor": "3,303 %",
+      "variacion": "−0,012 puntos; media provisional de diciembre: 3,332 % (noviembre: 3,314 %)",
+      "fecha": "8 dic 2026",
+      "fuente": "Euribor.com.es",
+      "url": "https://www.euribor.com.es/"
+    },
+    {
+      "producto": "Euro / dólar",
+      "valor": "1,0865 $/€ (aprox.)",
+      "variacion": "1 dólar = 0,9204 euros; sigue cerca de los mínimos de 20 meses (1,08)",
+      "fecha": "9 dic 2026 (madrugada)",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/12/09/cuantos-dolares-cuesta-un-euro-hoy-9-de-diciembre/"
+    },
+    {
+      "producto": "Urea / UAN (media mensual)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 957,5 / 1.464,7 USD/t N",
+      "fecha": "octubre 2026 (publicado el 17 nov)",
+      "fuente": "Agrodigital (AMIS/CRU)",
+      "url": "https://www.agrodigital.com/2026/11/17/precios-fertilizantes/"
+    }
+  ],
+  "secciones": [
+    {
+      "id": "sanidad",
+      "titulo": "Sanidad animal",
+      "items": [
+        {
+          "titular": "Shamonda: el Gobierno Vasco vigila los mosquitos Culicoides con dos estaciones, en Aia y en Vitoria",
+          "ambito": "local",
+          "resumen": "En respuesta parlamentaria, el Gobierno Vasco explica que vigila los Culicoides (los mosquitos que transmiten Shamonda, lengua azul y EHE) con trampas en Aia (Gipuzkoa) y Vitoria (Álava). No hay protocolo específico para casos sospechosos ni ayudas previstas por pérdidas.",
+          "detalle": "El virus Shamonda se detectó en Euskadi el 24 de octubre: el Laboratorio Nacional de Referencia confirmó un positivo en un bovino de una explotación de Gipuzkoa, el único caso confirmado hasta ahora. La consejera Amaia Barredo respondió a una pregunta de la parlamentaria del PP Ana Morales. Shamonda afecta sobre todo al vacuno, tiene baja mortalidad, no se transmite a las personas y no es de declaración obligatoria. Sobre lengua azul, no hay informe nuevo del MAPA desde el foco de Valladolid; País Vasco y Navarra siguen en zona de circulación esta temporada, sin focos nuevos publicados. Qué puede significar: el daño de Shamonda suele verse meses después, en abortos y terneros nacidos con malformaciones; conviene que el ganadero los anote y avise a su veterinario, aunque no haya ayudas.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-08",
+          "fuente": "elDiario.es Euskadi",
+          "url": "https://www.eldiario.es/euskadi/estaciones-muestreo-gipuzkoa-alava-vigilan-expansion-insectos-causantes-enfermedades-ganaderas_1_13714903.html"
+        },
+        {
+          "titular": "Gripe aviar: el confinamiento de aves no tiene fecha de fin; el año pasado duró unos cinco meses",
+          "ambito": "España",
+          "resumen": "Las medidas vigentes desde el 3 de diciembre (aves de corral confinadas en zonas de riesgo) no tienen fecha de fin: dependerán de la evolución. El norte, País Vasco incluido, está entre las zonas de más riesgo.",
+          "detalle": "Con datos hasta el 24 de noviembre, el último informe recoge 413 focos de gripe aviar de alta patogenicidad en aves silvestres en la UE, uno de ellos en España, además de 45 en granjas y 17 en aves cautivas. El confinamiento anterior se decretó en noviembre de 2025 y se levantó del todo el 16 de abril de 2026. Qué puede significar: en granjas de leche con gallinas u otras aves, deben seguir encerradas y alejadas de comederos, silos y agua del ganado, probablemente hasta la primavera.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-07",
+          "fuente": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/07/gripe-aviar-espana-3479729"
+        }
+      ]
+    },
+    {
+      "id": "ganadero",
+      "titulo": "Sector ganadero",
+      "items": [
+        {
+          "titular": "La leche en polvo entera cae un 5,5 % en los contratos de Fonterra y la mantequilla de EE. UU. sigue en mínimos desde 2020",
+          "ambito": "mundo",
+          "resumen": "En los contratos a plazo de la plataforma GDT, la leche en polvo entera baja a 3.805 USD/t (−5,5 %) y la desnatada a 4.150 (−0,8 %). En Chicago, la mantequilla lleva un mes en torno a 1,25 USD/lb, nivel de abril–mayo de 2020.",
+          "detalle": "Son datos de la semana hasta el 4 de diciembre. En EE. UU. también bajan la leche en polvo desnatada (−3,3 %) y el lactosuero (−3,5 %); el queso cheddar en bloque sube un 2,5 %. Los futuros de leche de clase III para enero están en 16,82 USD/cwt. La UE firmó el 22 de noviembre un acuerdo comercial con Indonesia que elimina la mayoría de aranceles a los lácteos. No hay resultados publicados del GDT Pulse de ayer; la próxima subasta completa es el 15 de diciembre. Qué puede significar: el mercado mundial sigue flojo, sobre todo en grasa; no ayuda a que la industria suba precios en la renovación de contratos de invierno.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-07",
+          "fuente": "HighGround Dairy",
+          "url": "https://www.highgrounddairy.com/monday-morning-huddle-7-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "agrario",
+      "titulo": "Agrario",
+      "items": [
+        {
+          "titular": "UAGN se suma a la protesta del sábado 12 en Pamplona contra los costes y los nuevos peajes",
+          "ambito": "local",
+          "resumen": "La Unión de Agricultores y Ganaderos de Navarra se une a taxistas (AITAN) y transportistas autónomos (TRADISNA) en una marcha el sábado 12 de diciembre a las 10:00 desde El Sadar.",
+          "detalle": "Denuncian la pérdida de rentabilidad por la subida de carburantes, seguros y mantenimiento; rechazan los nuevos peajes en carreteras forales y las cargas administrativas y tecnológicas sin ayudas ni plazos de adaptación. Piden al Gobierno de Navarra un diálogo inmediato. Lema: «No queremos sobrevivir, queremos vivir. Medidas urgentes ¡ya!». Qué puede significar: el malestar por costes en el campo navarro se suma a otros sectores; puede haber cortes de tráfico en Pamplona el sábado por la mañana.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-08",
+          "fuente": "Gaceta del Taxi",
+          "url": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxi-protesta-junto-transporte-sector-agrario-costes-peajes/20261208070000039598.html"
+        }
+      ]
+    },
+    {
+      "id": "geopolitica",
+      "titulo": "Geopolítica",
+      "items": [
+        {
+          "titular": "Ormuz (actualización): Irán dice que cinco petroleros chocaron con minas y el Brent sube a 90,75 dólares",
+          "ambito": "mundo",
+          "resumen": "Según la marina iraní y la Guardia Revolucionaria, al menos cinco petroleros resultaron dañados por minas en dos días en el estrecho de Ormuz. El Brent subió un 1,34 %, hasta 90,75 dólares.",
+          "detalle": "Uno de los buques chocó con una mina al este del estrecho y se incendió; otros cuatro, en la ruta sur cerca de Omán. Son datos iraníes que EFE no ha verificado. La agencia británica UKMTO lleva registrados nueve incidentes con barcos en Ormuz, el golfo Pérsico y el golfo de Omán en lo que va de diciembre. El lunes el Brent había bajado a 89,55 por el temor a exceso de oferta. Qué puede significar: la bajada lenta del gasóleo puede frenarse; cualquier escalada en la zona se nota en el depósito en una o dos semanas.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-08",
+          "fuente": "Infobae (EFE)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/08/el-barril-de-crudo-brent-sube-un-134-hasta-9075-dolares-tras-nuevos-ataques-en-ormuz/"
+        }
+      ]
+    },
+    {
+      "id": "rentabilidad",
+      "titulo": "Rentabilidad",
+      "items": [
+        {
+          "titular": "Gasóleo agrícola (actualización): Navarra baja de 1,50 €/l; media de España, 1,556",
+          "ambito": "España",
+          "resumen": "El gasóleo B baja otros 0,2 céntimos. En la zona: Navarra 1,498 €/l, Álava 1,592, Bizkaia 1,627 y Gipuzkoa 1,646.",
+          "detalle": "La media sale de 2.279 estaciones; en Navarra, de 103. Desde el 27 de febrero el gasóleo agrícola acumula una subida de 42,4 céntimos (+37,5 %). La rebaja de 6 céntimos del impuesto de hidrocarburos se acaba el 31 de diciembre. Qué puede significar: el precio está en su punto más bajo de las últimas semanas, pero el repunte del Brent por Ormuz puede cortar la bajada; para llenar depósito antes de enero, ahora es buen momento.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-08",
+          "fuente": "Precios del Campo (MITECO)",
+          "url": "https://preciosdelcampo.es/gasoleo-agricola/"
+        },
+        {
+          "titular": "El euríbor baja al 3,303 % el día que decide la Reserva Federal",
+          "ambito": "UE",
+          "resumen": "El euríbor a 12 meses bajó 0,012 puntos el 8 de diciembre, hasta el 3,303 %; la media provisional de diciembre es 3,332 %. La Fed anuncia esta tarde (hora española) su decisión: se espera una subida de 0,25 puntos.",
+          "detalle": "La media de diciembre se calcula con 5 de los 23 días hábiles del mes. El euro sigue cerca de 1,08 dólares (unos 1,0865 esta madrugada), en mínimos de 20 meses. El BCE se reúne el 17 de diciembre y el mercado espera también una subida. Qué puede significar: las cuotas de los préstamos variables que se revisen en enero seguirán algo más caras que hace un año; el euro débil mantiene cara la soja y los fertilizantes, que se pagan en dólares.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-08",
+          "fuente": "Euribor.com.es; Infobae",
+          "url": "https://www.euribor.com.es/"
+        }
+      ]
+    }
+  ],
+  "anguloComercial": [
+    "Shamonda: recuerda al ganadero que anote abortos y terneros con malformaciones en los próximos meses y avise al veterinario; es una buena entrada para hablar de fertilidad, transición y estado sanitario del rebaño.",
+    "Navarra ya tiene el gasóleo por debajo de 1,50 €/l y la rebaja fiscal acaba el 31 de diciembre: recordatorio útil para llenar depósito.",
+    "La protesta del sábado en Pamplona habla de costes: ofrece calcular el coste de ración por litro y buscar ahorro en el concentrado sin perder producción.",
+    "Con los lácteos flojos en el mercado mundial, la renovación de contratos será difícil: centra la visita en eficiencia (litros por kg de materia seca) más que en esperar subidas de precio."
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-09",
+      "evento": "Reunión de la Reserva Federal: decisión esta tarde, hora española (se espera subida de 0,25 puntos)",
+      "lugar": "Washington",
+      "url": "https://www.infobae.com/america/agencias/2026/12/06/los-mercados-descuentan-una-subida-de-25-puntos-en-los-tipos-de-interes-de-la-fed-en-su-ultima-reunion-del-ano/"
+    },
+    {
+      "fecha": "2026-12-09",
+      "evento": "La Comisión Europea prevé presentar la propuesta sobre jaulas para gallinas ponedoras",
+      "lugar": "Bruselas",
+      "url": "https://www.moncloa.com/2026/11/25/prohibicion-jaulas-ue-tribunal-general-3474300"
+    },
+    {
+      "fecha": "2026-12-10",
+      "evento": "Jornada técnica de NEIKER sobre innovación y manejo del cultivo de la patata (8:30–12:00)",
+      "lugar": "Álava",
+      "url": "https://www.uaga.eus/noticias/"
+    },
+    {
+      "fecha": "2026-12-12",
+      "evento": "Marcha de taxistas, transportistas y UAGN contra los costes y los nuevos peajes (10:00, desde El Sadar)",
+      "lugar": "Pamplona",
+      "url": "https://www.gacetadeltaxi.com/noticias-del-taxi/taxi-protesta-junto-transporte-sector-agrario-costes-peajes/20261208070000039598.html"
+    },
+    {
+      "fecha": "2026-12-15",
+      "evento": "Subasta Global Dairy Trade (evento 418)",
+      "lugar": "En línea",
+      "url": "https://www.globaldairytrade.info/en/gdt-events/calendar/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "evento": "Reunión del BCE sobre tipos de interés",
+      "lugar": "Fráncfort",
+      "url": "https://www.moncloa.com/2026/12/03/subida-tipos-bce-diciembre-euribor-3479928/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "evento": "Feria de Navidad con productos agrícolas y ganaderos (plaza de España)",
+      "lugar": "Vitoria-Gasteiz",
+      "url": "https://www.euskadi.eus/contenidos/informacion/ferias_locales2026/es_agripes/adjuntos/Ferias_locales_2026.pdf"
+    },
+    {
+      "fecha": "2026-12-17/18",
+      "evento": "Consejo Europeo sobre el presupuesto 2028-2034 (PAC); el día 17, manifestación de Copa-Cogeca \"No a los recortes de la PAC\"",
+      "lugar": "Bruselas",
+      "url": "https://www.moncloa.com/2026/12/01/movilizacion-agraria-bruselas-asaja-pac-3478874"
+    },
+    {
+      "fecha": "hasta el 22 dic",
+      "evento": "Ayudas de Navarra a inversiones agrarias con objetivo ambiental (plazo ampliado)",
+      "lugar": "Navarra",
+      "url": "https://theofficer.es/navarra-amplia-hasta-el-22-de-diciembre-el-plazo-de-ayudas-a-inversiones-agrarias/"
+    },
+    {
+      "fecha": "hasta el 31 dic",
+      "evento": "Último mes de la rebaja del impuesto de hidrocarburos (6 c/l en diciembre) que abarata el gasóleo agrícola",
+      "lugar": "España",
+      "url": "https://www.moncloa.com/2026/09/29/gasoleo-agricola-descuento-prorrogado-diciembre-3439719"
+    }
+  ]
+}
