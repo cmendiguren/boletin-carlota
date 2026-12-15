@@ -1,0 +1,359 @@
+{
+  "fecha": "2026-12-15",
+  "titulo": "Boletín Carlota – martes 15 de diciembre de 2026",
+  "ejemplo": false,
+  "generado": "2026-12-15T07:30:00+01:00",
+  "semaforo": {
+    "nivel": "amarillo",
+    "motivo": "Navarra es la comunidad con más casos humanos de tuberculosis por Mycobacterium bovis (11 confirmados y 4 probables), ligados a estancias en Marruecos y no al ganado navarro. Además, siguen activos los serotipos 1, 3 y 8 de lengua azul en España, aunque sin focos nuevos en el País Vasco ni en Navarra."
+  },
+  "destacados": [
+    "Sanidad investiga 30 casos humanos de tuberculosis por M. bovis; Navarra tiene 11 confirmados y 4 probables. Están ligados a viajes a Marruecos y la principal hipótesis es la leche cruda; no se han relacionado con el ganado español.",
+    "Se aplaza la gran protesta agraria del 17 de diciembre en Bruselas porque también se retrasa la cumbre europea sobre el presupuesto 2028-2034, que incluye la PAC.",
+    "Euskadi ya ha pagado el 89 % de las ayudas directas PAC 2026 tras un segundo pago de 8,6 millones. Faltan unos 4 millones por abonar."
+  ],
+  "margen": {
+    "tendencia": "se mantiene",
+    "texto": "No hay cambios importantes desde ayer: el petróleo se estabiliza tras la caída del viernes, los cereales siguen flojos en Chicago y el euríbor baja un poco. La leche cobra poco y la ración sigue cara, así que el margen sigue ajustado."
+  },
+  "precios": [
+    {
+      "producto": "Leche de vaca en origen, media España (INFOLAC/MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,484 €/l en octubre (julio, 0,465; hace un año, 0,542)",
+      "fecha": "octubre 2026 (publicado el 12 dic)",
+      "fuente": "AgroCLM (INFOLAC, MAPA)",
+      "url": "https://www.agroclm.com/2026/12/12/el-precio-de-la-leche-de-vaca-remonta-en-otono/"
+    },
+    {
+      "producto": "Leche de vaca en origen, País Vasco (INFOLAC/MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,507 €/l en octubre (septiembre, 0,502). Navarra no aparece en la información publicada",
+      "fecha": "octubre 2026 (publicado el 12 dic)",
+      "fuente": "Moncloa.com (INFOLAC, MAPA)",
+      "url": "https://www.moncloa.com/2026/12/12/precio-leche-vacuno-explotaciones-3485773"
+    },
+    {
+      "producto": "Leche cruda en la UE, octubre (Observatorio del Mercado de la Leche)",
+      "valor": "−12 % respecto a octubre de 2025",
+      "variacion": "España −10 %, Francia −8 %, Alemania −13 %, Países Bajos −15 %",
+      "fecha": "octubre 2026 (publicado el 4 dic)",
+      "fuente": "IndexBox (Comisión Europea)",
+      "url": "https://www.indexbox.io/blog/eu-raw-milk-prices-fall-sharply-year-on-year-in-october-2026/"
+    },
+    {
+      "producto": "Coste de la ración de vacuno de leche (estimación MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 314,84 €/t, +15,9 % en un año",
+      "fecha": "dato citado el 3 dic 2026",
+      "fuente": "AgroCLM (MAPA)",
+      "url": "https://www.agroclm.com/2026/12/03/el-precio-medio-en-origen-de-la-leche-de-vaca-ha-caido-un-114-por-ciento-en-el-ultimo-ano/"
+    },
+    {
+      "producto": "Mantequilla: futuro EEX diciembre / enero; Polonia 82 % (FCA)",
+      "valor": "3.825 / 3.775 €/t; 4,05 €/kg",
+      "variacion": "la curva de futuros sube hasta 4.575 €/t en diciembre de 2027; Polonia, +0,09 €/kg desde finales de noviembre",
+      "fecha": "futuros del 11 dic 2026; publicado el 14 dic",
+      "fuente": "Commodity Board (EEX)",
+      "url": "https://commodity-board.com/butter-prices-stabilise-on-eex-as-milk-supply-expands-globally"
+    },
+    {
+      "producto": "Holanda (ZuivelNL): mantequilla / desnatada consumo / entera",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 363 / 376 / 385 €/100 kg",
+      "fecha": "9 dic 2026",
+      "fuente": "Nieuwe Oogst (ZuivelNL)",
+      "url": "https://www.nieuweoogst.nl/nieuws/2026/12/09/zuivelnoteringen-maken-pas-op-de-plaats"
+    },
+    {
+      "producto": "GDT Pulse: leche en polvo entera / desnatada / mantequilla",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 3.812 / 4.017 / 3.880 USD/t (−5,3 / −2,3 / −5,8 %). La subasta completa (evento 418) es hoy, 15 dic; resultados por la tarde",
+      "fecha": "8 dic 2026",
+      "fuente": "Get Fair Dairy (datos GDT)",
+      "url": "https://getfairdairy.nl/en/market-data/gdt/pulse"
+    },
+    {
+      "producto": "Lonja de Barcelona: maíz nacional / maíz importación / trigo forrajero / cebada nacional",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 257 / 242 / 277 / 268 €/t",
+      "fecha": "sesión del 9 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de Barcelona)",
+      "url": "https://www.agronewscastillayleon.com/lonja-barcelona-precios-cereales-9-diciembre-2026"
+    },
+    {
+      "producto": "Harina de soja 47 %, Lonja de Barcelona",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 465 €/t (−12 €/t)",
+      "fecha": "sesión del 9 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de Barcelona)",
+      "url": "https://www.agronewscastillayleon.com/lonja-barcelona-precios-cereales-9-diciembre-2026"
+    },
+    {
+      "producto": "Maíz / cebada / trigo pienso, Lonja de León",
+      "valor": "252 / 228 / 233 €/t",
+      "variacion": "sin cambios; paja de cebada de primera, 70 €/t (+3)",
+      "fecha": "sesión del 9 dic 2026",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/precios-agrarios-7-11-diciembre-2026"
+    },
+    {
+      "producto": "Maíz / cebada / trigo pienso, Lonja del Ebro",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 254 / 243 / 261 €/t; alfalfa gránulo ≥16 % 240, pacas extra 310",
+      "fecha": "sesión del 30 nov",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/lonja-ebro-precios-semana-49-2026"
+    },
+    {
+      "producto": "Futuros Chicago: maíz / trigo / soja (contratos más negociados)",
+      "valor": "4,4375 / 5,585 / 12,6125 USD/bushel",
+      "variacion": "−0,1 / −0,3 / −0,2 % en la sesión asiática del lunes; el trigo, cerca de su mínimo desde febrero",
+      "fecha": "14 dic 2026 (media sesión)",
+      "fuente": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40453523/wheat-hovers-around-10-month-lows-as-ample-supply-spurs-fund-selling"
+    },
+    {
+      "producto": "Gasóleo B (agrícola), media España",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 1,556 €/l. Navarra 1,498, Álava 1,592, Bizkaia 1,627, Gipuzkoa 1,646",
+      "fecha": "8 dic 2026",
+      "fuente": "Precios del Campo (MITECO)",
+      "url": "https://preciosdelcampo.es/gasoleo-agricola/"
+    },
+    {
+      "producto": "Petróleo Brent",
+      "valor": "85,23 USD/barril",
+      "variacion": "+0,54 % el lunes por la mañana (sesión asiática), tras cerrar el viernes en 84,77, el nivel más bajo desde agosto",
+      "fecha": "14 dic 2026",
+      "fuente": "Euribor.com.es",
+      "url": "https://www.euribor.com.es/2026/12/14/precio-petroleo-hoy-14-diciembre-2026"
+    },
+    {
+      "producto": "Euríbor 12 meses",
+      "valor": "3,287 %",
+      "variacion": "−0,011 puntos; media provisional de diciembre: 3,314 %",
+      "fecha": "14 dic 2026",
+      "fuente": "Euribor.com.es (EMMI)",
+      "url": "https://euribor.com.es/euribor-diciembre-2026/"
+    },
+    {
+      "producto": "Euro / dólar",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 1,078 $/€",
+      "fecha": "11 dic 2026",
+      "fuente": "FXNX",
+      "url": "https://fxnx.com/es/analysis/eurusd-2026-12-11"
+    },
+    {
+      "producto": "Urea / UAN (media mensual)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 957,5 / 1.464,7 USD/t N",
+      "fecha": "octubre 2026 (publicado el 17 nov)",
+      "fuente": "Agrodigital (AMIS/CRU)",
+      "url": "https://www.agrodigital.com/2026/11/17/precios-fertilizantes/"
+    }
+  ],
+  "secciones": [
+    {
+      "id": "sanidad",
+      "titulo": "Sanidad animal",
+      "items": [
+        {
+          "titular": "Tuberculosis por M. bovis en personas: Navarra suma 11 casos confirmados y 4 probables, ligados a viajes a Marruecos",
+          "ambito": "local",
+          "resumen": "Sanidad investiga 30 casos humanos de tuberculosis zoonósica (20 confirmados y 10 probables) en Navarra, La Rioja, Murcia y la Comunitat Valenciana. No se han relacionado con el ganado español; la principal hipótesis es el consumo de leche cruda en Marruecos.",
+          "detalle": "Según el informe del CCAES del 10 de diciembre, Navarra es la comunidad con más casos (11 confirmados y 4 probables), seguida de La Rioja (7 y 3), Murcia (1 y 3) y la Comunitat Valenciana (1). De los 20 confirmados, 18 habían estado en Taourirt y uno en Guercif (Marruecos); siete son menores de 14 años y la mayoría de los casos son extrapulmonares. Varios pacientes habían tomado leche cruda o lácteos sin pasteurizar. El Ministerio considera el riesgo para la población general en España «muy bajo», pero recuerda que veterinarios, ganaderos, trabajadores de mataderos y tratantes tienen más exposición laboral. Recomienda tomar solo leche pasteurizada o UHT, evitar quesos frescos de origen desconocido y lavarse las manos tras visitar granjas. Investigan juntos Sanidad, Agricultura, AESAN y las cuatro comunidades. Qué puede significar: la noticia no implica a las granjas navarras, pero puede generar preguntas de los clientes y de los consumidores; buen momento para recordar el valor del saneamiento y de no consumir leche cruda del tanque.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-10",
+          "fuente": "Diario Veterinario (CCAES, Ministerio de Sanidad); Navarra.com",
+          "url": "https://www.diarioveterinario.com/t/6127137/sanidad-investiga-30-casos-tuberculosis-zoonosica-cuatro-comunidades-autonomas"
+        },
+        {
+          "titular": "Lengua azul: sin informes nuevos desde el 10 de diciembre",
+          "ambito": "España",
+          "resumen": "El último informe del Ministerio sigue siendo el del 10 de diciembre: seis focos con los serotipos 1, 3 y 8, ninguno en el País Vasco ni en Navarra.",
+          "detalle": "Los focos de ese informe estaban en Granada (serotipo 8), Madrid (1), Murcia (3) y Valladolid (1) en bovino, y en Alicante (3) y Jaén (8) en ovino. El Ministerio incluye al País Vasco y a Navarra entre las comunidades con circulación del virus esta temporada, pero sin focos nuevos en esta actualización. Recordatorio: Álava, Bizkaia y parte de Gipuzkoa entran el 30 de diciembre en el periodo estacionalmente libre de vectores; Donostialdea-Bidasoa, Kosta, Tolosaldea y las comarcas navarras de Elizondo y Santesteban no. Qué puede significar: la vacunación frente a los serotipos que circulan sigue siendo la principal medida.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-10",
+          "fuente": "Diario Veterinario (MAPA)",
+          "url": "https://www.diarioveterinario.com/t/6126619/actualizacion-situacion-lengua-azul-espana"
+        },
+        {
+          "titular": "Gripe aviar H5N1 en vacuno de leche en EE. UU.: 55 rebaños nuevos desde mediados de octubre",
+          "ambito": "mundo",
+          "resumen": "Siete estados han notificado 55 rebaños lecheros infectados desde el 15 de octubre, 42 de ellos en Washington. El total acumulado ronda los 1.239 rebaños en 22 estados.",
+          "detalle": "Colorado, Idaho, Indiana, Oklahoma, Oregón y Texas han notificado entre uno y cinco rebaños cada uno. Desde 2024 EE. UU. confirma 76 casos humanos de gripe aviar, con tres muertes asociadas (dato del CDC del 4 de diciembre). En España no hay casos en vacuno; el último informe oficial solo recoge un foco en ave silvestre esta temporada. Qué puede significar: sin riesgo directo para la zona, pero conviene seguir evitando el acceso de aves silvestres a comederos y agua.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-09",
+          "fuente": "Feedstuffs",
+          "url": "https://feedstuffs.com/dairy/renewed-surge-of-h5n1-spreads-among-cattle-in-more-states"
+        }
+      ]
+    },
+    {
+      "id": "ganadero",
+      "titulo": "Sector ganadero",
+      "items": [
+        {
+          "titular": "La leche cruda cuesta en la UE un 12 % menos que hace un año; en España, un 10 % menos",
+          "ambito": "UE",
+          "resumen": "Según el Observatorio del Mercado de la Leche de la Comisión Europea, en octubre el precio de la leche cruda bajó un 12 % de media en la UE respecto a octubre de 2025. España cae menos que los grandes productores del norte.",
+          "detalle": "Por países, Francia baja un 8 %, España un 10 %, Alemania un 13 % y Países Bajos un 15 %. En mantequilla, los futuros de la EEX para diciembre cotizan a 3.825 €/t y la curva sube hasta 4.575 €/t en diciembre de 2027, lo que apunta a un mercado más ajustado el año que viene; la mantequilla polaca sube a 4,05 €/kg. La relación entre mantequilla y leche en polvo desnatada es la más baja desde 2007. Qué puede significar: la caída del precio es general en Europa y no solo española, y el mercado de futuros descuenta una recuperación gradual durante 2027.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-14",
+          "fuente": "IndexBox (Comisión Europea); Commodity Board (EEX)",
+          "url": "https://www.indexbox.io/blog/eu-raw-milk-prices-fall-sharply-year-on-year-in-october-2026/"
+        },
+        {
+          "titular": "Javier Valle, nuevo director general de la patronal de industrias lácteas FeNIL, tras más de 20 años de Luis Calabozo",
+          "ambito": "España",
+          "resumen": "La asamblea de FeNIL, que agrupa a más de 60 empresas que transforman el 95 % de la leche española, ha nombrado a Javier Valle director general.",
+          "detalle": "Valle dirigía desde 2019 la asociación de Zumos y Gazpachos de España y antes trabajó nueve años en Bruselas, en FIAB y en Copa-Cogeca. Sustituye a Luis Calabozo. Entre sus prioridades cita defender el valor nutricional de los lácteos y crear un entorno favorable a la producción y transformación de leche en España. El presidente de FeNIL es Javier Roza. Qué puede significar: cambio de interlocutor de la industria en plena renovación de contratos con los ganaderos.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-14",
+          "fuente": "PR Noticias",
+          "url": "https://prnoticias.com/2026/12/14/javier-valle-nuevo-director-general-de-la-federacion-nacional-de-industrias-lacteas-fenil/"
+        },
+        {
+          "titular": "Nace PT Láctea, una plataforma de I+D+i del sector lácteo con 63 entidades de España y Portugal",
+          "ambito": "España",
+          "resumen": "La plataforma, gestionada por el Clúster Alimentario de Galicia (Clusaga), trabajará de 2027 a 2028 en una agenda de investigación láctea para 2028-2034.",
+          "detalle": "Reúne a 63 entidades de una docena de comunidades y de Portugal, con siete grupos de trabajo sobre leche de vaca, oveja y cabra y más de diez encuentros previstos. La adhesión sigue abierta. La información publicada no cita entidades del País Vasco ni de Navarra. Qué puede significar: puede ser una vía de financiación para proyectos de innovación en granja; habrá que ver si se suman NEIKER, INTIA o cooperativas de la zona.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-14",
+          "fuente": "Demócrata",
+          "url": "https://democrata.es/agricultura-alimentacion/pt-lactea-reune-a-63-entidades-de-espana-y-portugal-en-una-plataforma-tecnologica"
+        }
+      ]
+    },
+    {
+      "id": "agrario",
+      "titulo": "Agrario",
+      "items": [
+        {
+          "titular": "Euskadi paga 8,6 millones más de la PAC 2026 y llega al 89 % de las ayudas directas",
+          "ambito": "local",
+          "resumen": "Con este segundo pago, el Gobierno Vasco ha abonado unos 35,3 millones de las ayudas directas de la PAC 2026. Quedan algo más de 4 millones, sin fecha anunciada.",
+          "detalle": "El primer pago de la campaña fue de 26,7 millones. Son ayudas del FEAGA que tramita el Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca. La información publicada no detalla cuántos perceptores hay ni el reparto por territorios o sectores. Qué puede significar: la mayoría de los ganaderos de leche vascos ya habrán cobrado; quien no lo haya hecho puede tener el expediente en revisión.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-13",
+          "fuente": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/13/pago-pac-euskadi-2026-ejecucion-ayudas-3486011"
+        },
+        {
+          "titular": "Cereales en Chicago: el trigo, cerca de su mínimo desde febrero; maíz y soja, algo más bajos",
+          "ambito": "mundo",
+          "resumen": "El lunes por la mañana el trigo cotizaba a 5,585 $/bushel, el maíz a 4,4375 y la soja a 12,6125, con ligeras bajadas, por la abundante oferta mundial y la venta de los fondos.",
+          "detalle": "El viernes el trigo llegó a 5,5625 $/bushel, su nivel más bajo desde el 19 de febrero. Pesan las grandes cosechas de Argentina y Australia, la demanda débil y un dólar en máximos de 21 meses. En España, la Lonja de León repitió el 9 de diciembre (maíz 252 €/t, cebada 228, trigo pienso 233). Qué puede significar: no hay presión al alza en el cereal importado; buen momento para valorar coberturas de pienso para el primer trimestre.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-14",
+          "fuente": "Business Recorder (Reuters); Agronews Castilla y León",
+          "url": "https://www.brecorder.com/news/40453523/wheat-hovers-around-10-month-lows-as-ample-supply-spurs-fund-selling"
+        }
+      ]
+    },
+    {
+      "id": "geopolitica",
+      "titulo": "Geopolítica",
+      "items": [
+        {
+          "titular": "Copa-Cogeca aplaza la protesta del 17 de diciembre en Bruselas porque también se retrasa la cumbre sobre el presupuesto 2028-2034",
+          "ambito": "UE",
+          "resumen": "Las organizaciones agrarias europeas han suspendido la movilización tras el aplazamiento de la cumbre del Consejo Europeo sobre el marco financiero 2028-2034, que decide el dinero de la PAC.",
+          "detalle": "Copa-Cogeca celebró una sesión extraordinaria y justificó el aplazamiento por la incertidumbre sobre cuándo volverán a reunirse los jefes de Estado y de Gobierno. Por ahora no hay nueva fecha ni para la cumbre ni para la protesta, en la que se esperaban unos 2.000 tractores y unos 300 agricultores españoles, entre ellos de ASAJA. Qué puede significar: la negociación del presupuesto de la PAC se alarga a 2027, y con ella la incertidumbre sobre las ayudas del próximo periodo.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-14",
+          "fuente": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/14/copa-cogeca-aplaza-protesta-pac-17d-3486894"
+        },
+        {
+          "titular": "El petróleo se estabiliza en torno a 85 dólares tras su gran caída del viernes",
+          "ambito": "mundo",
+          "resumen": "El Brent subía el lunes por la mañana un 0,54 %, hasta 85,23 dólares, en lo que los analistas ven una corrección técnica, no un cambio de tendencia.",
+          "detalle": "El WTI cotizaba a 77,53 dólares (+0,43 %). La AIE, JPMorgan y HSBC prevén exceso de oferta en 2027; las reservas de EE. UU. subieron 2,4 millones de barriles y la distensión con Irán reduce el riesgo en Ormuz. Qué puede significar: si el crudo se mantiene en estos niveles, el gasóleo agrícola debería bajar algo en las próximas semanas, aunque en enero desaparece la rebaja fiscal de 6 céntimos.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-14",
+          "fuente": "Euribor.com.es",
+          "url": "https://www.euribor.com.es/2026/12/14/precio-petroleo-hoy-14-diciembre-2026"
+        }
+      ]
+    },
+    {
+      "id": "rentabilidad",
+      "titulo": "Rentabilidad",
+      "items": [
+        {
+          "titular": "El euríbor vuelve a bajar, al 3,287 %, a tres días de la reunión del BCE",
+          "ambito": "UE",
+          "resumen": "El euríbor a 12 meses bajó el lunes 0,011 puntos. La media provisional de diciembre queda en el 3,314 %, un punto por encima de la de diciembre de 2025.",
+          "detalle": "El BCE decide el jueves 17 y el mercado espera una subida de tipos. Con una media de diciembre de 2025 del 2,267 %, las revisiones anuales de enero encarecerán las cuotas de los préstamos variables. Qué puede significar: el cliente que esté pensando en una inversión (robot, nave, tanque) debería comparar ya tipo fijo y variable.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-14",
+          "fuente": "Euribor.com.es (EMMI)",
+          "url": "https://euribor.com.es/euribor-diciembre-2026/"
+        }
+      ]
+    }
+  ],
+  "anguloComercial": [
+    "Si algún cliente navarro pregunta por los casos de tuberculosis: son personas que se contagiaron en Marruecos, no hay relación con el ganado de aquí. Aprovecha para recordar el saneamiento, la bioseguridad con la fauna silvestre y que en casa no se tome leche cruda del tanque.",
+    "La caída del precio de la leche es general en Europa (−12 % de media) y el País Vasco sigue pagando por encima de la media española: el margen se gana en el coste por litro, revisa la eficiencia alimenticia.",
+    "Con los cereales flojos en Chicago y la soja más barata que hace dos semanas, propone revisar ración y valorar coberturas de pienso para el primer trimestre.",
+    "En Euskadi ya se ha pagado el 89 % de la PAC: si un cliente no ha cobrado, sugiérele que consulte el estado de su expediente."
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-15",
+      "evento": "Subasta Global Dairy Trade (evento 418); resultados esta tarde",
+      "lugar": "En línea",
+      "url": "https://www.globaldairytrade.info/en/gdt-events/calendar/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "evento": "Reunión del BCE sobre tipos de interés",
+      "lugar": "Fráncfort",
+      "url": "https://www.moncloa.com/2026/12/03/subida-tipos-bce-diciembre-euribor-3479928/"
+    },
+    {
+      "fecha": "2026-12-17",
+      "evento": "Feria de Navidad con productos agrícolas y ganaderos (plaza de España)",
+      "lugar": "Vitoria-Gasteiz",
+      "url": "https://www.euskadi.eus/contenidos/informacion/ferias_locales2026/es_agripes/adjuntos/Ferias_locales_2026.pdf"
+    },
+    {
+      "fecha": "aplazado",
+      "evento": "Consejo Europeo sobre el presupuesto 2028-2034 (PAC) y protesta agraria de Copa-Cogeca en Bruselas, previstos para el 17–18 de diciembre: sin nueva fecha",
+      "lugar": "Bruselas",
+      "url": "https://www.moncloa.com/2026/12/14/copa-cogeca-aplaza-protesta-pac-17d-3486894"
+    },
+    {
+      "fecha": "hasta el 22 dic",
+      "evento": "Ayudas de Navarra a inversiones agrarias con objetivo ambiental (plazo ampliado)",
+      "lugar": "Navarra",
+      "url": "https://theofficer.es/navarra-amplia-hasta-el-22-de-diciembre-el-plazo-de-ayudas-a-inversiones-agrarias/"
+    },
+    {
+      "fecha": "2026-12-30",
+      "evento": "Álava, Bizkaia y parte de Gipuzkoa entran en el periodo estacionalmente libre de vectores de lengua azul",
+      "lugar": "País Vasco"
+    },
+    {
+      "fecha": "hasta el 31 dic",
+      "evento": "Último mes de la rebaja del impuesto de hidrocarburos (6 c/l en diciembre) que abarata el gasóleo agrícola",
+      "lugar": "España",
+      "url": "https://www.moncloa.com/2026/09/29/gasoleo-agricola-descuento-prorrogado-diciembre-3439719"
+    }
+  ]
+}
