@@ -1,0 +1,344 @@
+{
+  "fecha": "2026-12-24",
+  "titulo": "Boletín Carlota – jueves 24 de diciembre de 2026",
+  "ejemplo": false,
+  "generado": "2026-12-24T07:00:00+01:00",
+  "semaforo": {
+    "nivel": "amarillo",
+    "motivo": "Sin focos nuevos en el País Vasco ni en Navarra desde ayer, pero la lengua azul sigue con circulación confirmada en ambas comunidades hasta el periodo libre de vectores del 30 de diciembre."
+  },
+  "destacados": [
+    "El Gobierno prorroga hasta el 31 de enero de 2027 la ayuda de hasta 20 céntimos por litro de gasóleo agrícola, que vencía el 31 de diciembre (Consejo de Ministros del 21 de diciembre).",
+    "El Brent cae en torno a un 3 % el miércoles, hasta unos 91 $, después de que Trump dijera que no hay un plan inmediato contra Irán; el día anterior había subido un 3,6 % por los ataques en Ormuz.",
+    "La soja rebota en Chicago (+6,43 $/t, hasta 471,89 $/t) por la ola de calor prevista en Brasil, y la harina de soja sube 6 $/t. Rabobank prevé que la leche de la UE solo crezca un 0,2 % en 2027."
+  ],
+  "margen": {
+    "tendencia": "se mantiene",
+    "texto": "La prórroga de la ayuda al gasóleo hasta enero y la bajada del Brent alivian algo los costes, pero la soja vuelve a subir y la leche sigue sin mejorar en origen: el margen sigue apretado."
+  },
+  "precios": [
+    {
+      "producto": "Leche de vaca en origen, media España (INFOLAC/MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,484 €/l en octubre (julio, 0,465; hace un año, 0,542)",
+      "fecha": "octubre 2026 (publicado el 12 dic)",
+      "fuente": "AgroCLM (INFOLAC, MAPA)",
+      "url": "https://www.agroclm.com/2026/12/12/el-precio-de-la-leche-de-vaca-remonta-en-otono/"
+    },
+    {
+      "producto": "Leche de vaca en origen, País Vasco (INFOLAC/MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,507 €/l en octubre (septiembre, 0,502). Navarra no aparece en la información publicada",
+      "fecha": "octubre 2026 (publicado el 12 dic)",
+      "fuente": "Moncloa.com (INFOLAC, MAPA)",
+      "url": "https://www.moncloa.com/2026/12/12/precio-leche-vacuno-explotaciones-3485773"
+    },
+    {
+      "producto": "Leche de vaca en origen, Asturias (SADEI)",
+      "valor": "0,494 €/l",
+      "variacion": "−9,1 % sobre octubre de 2025",
+      "fecha": "octubre 2026 (publicado el 9 dic)",
+      "fuente": "eDairy News Español (SADEI)",
+      "url": "https://es.edairynews.com/espana-menos-productores-misma-leche/"
+    },
+    {
+      "producto": "Futuros EEX: mantequilla enero / febrero / junio 2027",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 3.778 / 3.864 / 4.111 €/t; leche líquida (dic 2026–jun 2027): 42,75–46,75 €/100 kg",
+      "fecha": "22 dic 2026",
+      "fuente": "Commodity Board News (EEX)",
+      "url": "https://commodity-board.com/butter-prices-edge-higher-on-eex-while-polish-spot-slips-2"
+    },
+    {
+      "producto": "Observatorio lácteo UE: mantequilla / leche desnatada en polvo / entera en polvo / cheddar",
+      "valor": "382 / 365 / 392 / 340 €/100 kg",
+      "variacion": "semana anterior: 389 / 362 / 393 / 343. Baja la mantequilla, la desnatada en polvo sube algo",
+      "fecha": "precios hasta el 20 dic 2026 (publicado el 23 dic)",
+      "fuente": "IndexBox (Observatorio del Mercado de la Leche de la UE)",
+      "url": "https://indexbox.io/es/blog/eu-dairy-prices-show-diverging-annual-trends-in-december-2026"
+    },
+    {
+      "producto": "GDT (subasta completa): índice / leche en polvo entera / desnatada / mantequilla",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: −3,0 % / 3.743 / 3.981 / 3.843 USD/t. Próxima subasta: 5 de enero",
+      "fecha": "15 dic 2026",
+      "fuente": "Cheese Reporter (datos GDT)",
+      "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/"
+    },
+    {
+      "producto": "Coste de la ración de vacuno de leche (estimación MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 314,84 €/t, +15,9 % en un año",
+      "fecha": "dato citado el 3 dic 2026",
+      "fuente": "AgroCLM (MAPA)",
+      "url": "https://www.agroclm.com/2026/12/03/el-precio-medio-en-origen-de-la-leche-de-vaca-ha-caido-un-114-por-ciento-en-el-ultimo-ano/"
+    },
+    {
+      "producto": "Lonja de Salamanca: trigo / cebada / maíz",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 244 / 239 / 244 €/t (sin cambios)",
+      "fecha": "sesión del 21 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de Salamanca)",
+      "url": "https://www.agronewscastillayleon.com/lonja-salamanca-21-diciembre-2026-precios"
+    },
+    {
+      "producto": "Lonja del Ebro: trigo / cebada / maíz",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 264 / 248 / 256 €/t. Binéfar: trigo 268, cebada 255, maíz 249",
+      "fecha": "semana del 14 al 18 dic 2026",
+      "fuente": "Agroinformación",
+      "url": "https://agroinformacion.com/el-cereal-encara-el-final-de-ano-con-una-presion-bajista-del-exterior-que-provoca-ligeros-ajustes-a-la-baja-en-la-mayoria-de-cereales/"
+    },
+    {
+      "producto": "Harina de soja 47 %, Lonja de Barcelona",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 465 €/t (−12 €/t). La soja que cumple el EUDR cotiza con unos 30 €/t de prima",
+      "fecha": "sesión del 9 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de Barcelona); Economía 3",
+      "url": "https://www.agronewscastillayleon.com/lonja-barcelona-precios-cereales-9-diciembre-2026"
+    },
+    {
+      "producto": "Chicago, marzo 2027: soja / maíz / trigo / harina de soja",
+      "valor": "471,89 / 175,98 / 203,29 / 382,05 USD/t",
+      "variacion": "+6,43 (+1,4 %) / +1,77 / +2,20 / +6,06 USD/t en el día",
+      "fecha": "cierre del 23 dic 2026",
+      "fuente": "Ruralnet",
+      "url": "https://ruralnet.com.ar/mercado-granos-23-diciembre-2026/"
+    },
+    {
+      "producto": "Euronext (París), marzo 2027: trigo / maíz",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 235,75 / 266,50 €/t",
+      "fecha": "cierre del 18 dic 2026",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/precios-mundiales-cereales-trigo-maiz-colza-soja-18-diciembre-2026"
+    },
+    {
+      "producto": "Gasóleo B (agrícola), media España",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 1,482 €/l (Navarra 1,430, Álava 1,526, Bizkaia 1,544, Gipuzkoa 1,577). La ayuda de hasta 20 c/l se prorroga hasta el 31 de enero",
+      "fecha": "20 dic 2026",
+      "fuente": "Precios del Campo (MITECO); MAPA",
+      "url": "https://preciosdelcampo.es/gasoleo-agricola/"
+    },
+    {
+      "producto": "Petróleo Brent (febrero)",
+      "valor": "91,08 USD/barril (miércoles, 10:45)",
+      "variacion": "−3 % sobre el cierre del martes (93,90)",
+      "fecha": "23 dic 2026",
+      "fuente": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/el-brent-cae-un-3-y-baja-a-los-91-dolares-tras-el-repunte-del-martes-por-las-tensiones-en-ormuz"
+    },
+    {
+      "producto": "Euríbor 12 meses",
+      "valor": "3,368 %",
+      "variacion": "+0,016 puntos; media provisional de diciembre 3,326 %",
+      "fecha": "23 dic 2026",
+      "fuente": "Euribor.com.es",
+      "url": "https://euribor.com.es/euribor-diciembre-2026/"
+    },
+    {
+      "producto": "Tipo de depósito del BCE",
+      "valor": "2,75 %",
+      "variacion": "+0,25 puntos, en vigor desde el 23 de diciembre",
+      "fecha": "decisión del 17 dic 2026",
+      "fuente": "Banco Central Europeo",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+    },
+    {
+      "producto": "Euro / dólar",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: en torno a 1,070 $/€ antes del dato de inflación PCE de EE. UU.",
+      "fecha": "22 dic 2026",
+      "fuente": "FXStreet",
+      "url": "https://www.fxstreet.es/news/el-euro-apenas-se-mueve-a-la-espera-de-la-inflacion-de-eeuu-y-la-navidad-202612222226"
+    },
+    {
+      "producto": "Urea / UAN (media mensual)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 957,5 / 1.464,7 USD/t N",
+      "fecha": "octubre 2026 (publicado el 17 nov)",
+      "fuente": "Agrodigital (AMIS/CRU)",
+      "url": "https://www.agrodigital.com/2026/11/17/precios-fertilizantes/"
+    }
+  ],
+  "secciones": [
+    {
+      "id": "sanidad",
+      "titulo": "Sanidad animal",
+      "items": [
+        {
+          "titular": "Lengua azul: sin informe nuevo; el País Vasco y Navarra siguen con circulación hasta el 30 de diciembre",
+          "ambito": "España",
+          "resumen": "No hay actualización del MAPA desde la del 22 de diciembre. El foco en ciervos de Ciudad Real (serotipos 1 y 4) está en Almodóvar del Campo y se confirmó el 18 de diciembre en el laboratorio de Algete.",
+          "detalle": "El último informe semanal (22 de diciembre) sumó ese foco y otro de serotipo 3 en vacuno en Zaragoza, y mantiene al País Vasco y Navarra entre las comunidades con circulación en toda su superficie. Qué puede significar: en estos días festivos conviene que la desinsectación y la vigilancia de fiebre, cojeras o lesiones en morro no se relajen hasta el periodo libre de vectores del 30 de diciembre.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-23",
+          "fuente": "CLM24 (MAPA)",
+          "url": "https://clm24.es/provincias/ciudad-real/lengua-azul-agricultura-confirma-nuevo-foco-ciudad-real/20261223185947487318.html"
+        },
+        {
+          "titular": "Castilla y León cambia su protocolo de saneamiento ganadero y abre polémica",
+          "ambito": "España",
+          "resumen": "La modificación del protocolo de saneamiento (controles oficiales, muestreos y medidas ante positivos) en Castilla y León ha generado debate: ASAJA Ávila denuncia alarmismo sobre la carne y UPA pide una sanidad animal pública basada en criterios técnicos.",
+          "detalle": "La información publicada no detalla qué ha cambiado en el protocolo. Qué puede significar: en la zona no cambia nada, pero los cambios de saneamiento en comunidades vecinas pueden afectar a la compra de novillas y a los requisitos de movimiento; conviene preguntar al veterinario oficial antes de traer animales de allí.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-23",
+          "fuente": "Moncloa.com",
+          "url": "https://moncloa.com/2026/12/23/saneamiento-ganadero-castilla-leon-asaja-3492274"
+        }
+      ]
+    },
+    {
+      "id": "ganadero",
+      "titulo": "Sector ganadero",
+      "items": [
+        {
+          "titular": "Rabobank: la leche de la UE solo crecerá un 0,2 % en 2027 y la de los grandes exportadores un 0,9 %",
+          "ambito": "mundo",
+          "resumen": "Según el informe trimestral de Rabobank (cuarto trimestre de 2026), la producción de los siete grandes exportadores crecerá un 0,9 % en 2027, frente al 3,1 % de 2026. La UE apenas crecerá un 0,2 %.",
+          "detalle": "Estados Unidos crecería cerca de un 2 %, Brasil un 1,5 %, China un 1,2 % y Nueva Zelanda alrededor de un 1 %. Las importaciones netas de lácteos de China subirían un 5 % (leche entera en polvo, un 10 %). El banco espera que la abundante producción de queso y mantequilla de EE. UU. siga presionando sus precios en 2027, y que la UE esté condicionada por la inflación y la energía. Qué puede significar: menos leche en el mundo es la condición para que los precios se recuperen en la segunda mitad de 2027, como ya apuntan los futuros de mantequilla.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-23",
+          "fuente": "eDairy News Español (Rabobank)",
+          "url": "https://es.edairynews.com/mercado-lacteo-mundial-encara-2027"
+        },
+        {
+          "titular": "Observatorio lácteo UE: la mantequilla baja a 382 €/100 kg y la leche desnatada en polvo sube a 365",
+          "ambito": "UE",
+          "resumen": "En la semana hasta el 20 de diciembre, la mantequilla bajó a 382 €/100 kg (389 la semana anterior), la leche desnatada en polvo subió a 365 (362), la entera en polvo quedó en 392 y el cheddar en 340.",
+          "detalle": "El gouda cotiza a 405 €/100 kg, el emmental a 541 y el suero en polvo a 158. Qué puede significar: la grasa sigue sin encontrar suelo en Europa mientras la proteína se estabiliza; no hay señal para que las industrias suban el precio en origen en enero.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-23",
+          "fuente": "IndexBox (Observatorio del Mercado de la Leche de la UE)",
+          "url": "https://indexbox.io/es/blog/eu-dairy-prices-show-diverging-annual-trends-in-december-2026"
+        },
+        {
+          "titular": "Galicia: Unións Agrarias ve insuficiente la subida de 1,5 céntimos en los contratos de diciembre y critica la entrada de Lactogal en CoRural",
+          "ambito": "España",
+          "resumen": "Óscar Pose (Unións Agrarias) dice que 2026, que parecía un buen año, «acaba siendo un año malo» por la caída del precio en primavera y la subida de costes; la renovación de contratos de diciembre solo subió 1,5 céntimos.",
+          "detalle": "Critica que la entrada de la cooperativa portuguesa Lactogal en CoRural deje más del 70 % del capital fuera de Galicia. Galicia ha pasado de unas 10.000 granjas lácteas en 2015 a unas 4.600. Pide un observatorio de precios, más control de la leche que entra, penalizar a las industrias que incumplan y que la Interprofesional (InLac) se implique en los índices de los contratos. Qué puede significar: da una referencia de cómo se están renovando los contratos en la cornisa; útil para preguntar a los ganaderos de la zona cómo les ha ido su renovación.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-23",
+          "fuente": "Adiante Galicia",
+          "url": "https://adiantegalicia.es/actualidade/2026/12/23/oscar-pose-corural-unions-agrarias.html"
+        }
+      ]
+    },
+    {
+      "id": "agrario",
+      "titulo": "Agrario",
+      "items": [
+        {
+          "titular": "Tiempo: Nochebuena con nieblas y Navidad soleada, con heladas en el interior de Álava",
+          "ambito": "local",
+          "resumen": "Euskalmet prevé para hoy bancos de niebla al principio del día y poca probabilidad de lluvia débil en la vertiente cantábrica, con máximas de 10 a 15 °C. El 25 será más soleado, con posibles heladas en el interior, sobre todo en Álava.",
+          "detalle": "Mínimas por debajo de 10 °C hoy (hasta 5 °C en la mitad sur) y algo más bajas el día de Navidad; viento flojo. Euskalmet avisa de pleamares importantes el 25. La previsión es del 21 de diciembre: conviene consultar los avisos del día. Qué puede significar: con nieblas y heladas matinales, ojo a bebederos y a la ventilación de las naves; buen momento para secar camas tras las lluvias.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-21",
+          "fuente": "Onda Vasca (Euskalmet)",
+          "url": "https://www.ondavasca.com/euskalmet-preve-una-nochebuena-y-navidad-con-tiempo-anticiclonico-y-temperaturas-suaves/"
+        },
+        {
+          "titular": "La soja rebota en Chicago por el calor previsto en Brasil; la harina de soja sube 6 $/t",
+          "ambito": "mundo",
+          "resumen": "El miércoles, la soja de marzo cerró en 471,89 $/t (+6,43 $, +1,4 %), el maíz en 175,98 (+1,77) y el trigo en 203,29 (+2,20). La harina de soja subió 6,06 $/t, hasta 382,05.",
+          "detalle": "La soja sube por los pronósticos de ola de calor en Brasil para Navidad y Año Nuevo y por la demanda de embarques de EE. UU., aunque las ventas semanales fueron menores de lo esperado y preocupa que China compre menos. El maíz sube por exportaciones semanales de 2,04 Mt, por encima de lo esperado; el trigo, por compras técnicas tras las bajadas del martes. Qué puede significar: recupera casi toda la caída del martes; con el EUDR obligatorio desde el 30 de diciembre, la proteína tiene más riesgo de subir que de bajar en enero.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-23",
+          "fuente": "Ruralnet",
+          "url": "https://ruralnet.com.ar/mercado-granos-23-diciembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "geopolitica",
+      "titulo": "Geopolítica",
+      "items": [
+        {
+          "titular": "Petróleo (actualización): el Brent cae un 3 %, hasta unos 91 $, tras decir Trump que no hay un plan inmediato contra Irán",
+          "ambito": "mundo",
+          "resumen": "El Brent de febrero bajaba un 3 % el miércoles, hasta 91,08 $ a media mañana, tras subir un 3,6 % el martes. Trump dijo, tras reunirse con el primer ministro israelí, Gadi Eisenkot, que no hay un plan inmediato de nuevas acciones militares contra Irán.",
+          "detalle": "La tensión sigue: la Guardia Revolucionaria iraní informó del incendio de varios petroleros en Ormuz alcanzados por explosivos, los hutíes reivindicaron nuevos ataques contra instalaciones energéticas saudíes, e Irán advirtió de una respuesta a EE. UU. por la muerte de cuatro miembros de Kataib Hizbulá en un ataque con dron en Irak. Los analistas siguen previendo abundante oferta en 2027, lo que limita las subidas. Qué puede significar: el gasóleo puede moverse mucho en las próximas semanas; la prórroga de la ayuda (ver Rentabilidad) amortigua el golpe hasta finales de enero.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-23",
+          "fuente": "El Periódico de la Energía; Capital",
+          "url": "https://elperiodicodelaenergia.com/el-brent-cae-un-3-y-baja-a-los-91-dolares-tras-el-repunte-del-martes-por-las-tensiones-en-ormuz"
+        }
+      ]
+    },
+    {
+      "id": "rentabilidad",
+      "titulo": "Rentabilidad",
+      "items": [
+        {
+          "titular": "El Gobierno prorroga hasta el 31 de enero la ayuda de hasta 20 céntimos por litro de gasóleo agrícola",
+          "ambito": "España",
+          "resumen": "El Consejo de Ministros (en funciones) aprobó el 21 de diciembre prorrogar un mes la ayuda de hasta 20 c/l de gasóleo B, que se cobra como devolución del Impuesto Especial sobre Hidrocarburos. Vencía el 31 de diciembre.",
+          "detalle": "La prórroga suma 18,1 millones para el sector agrario (177,1 millones acumulados en gasóleo agrario). No incluye nuevas ayudas a fertilizantes: España ya ha alcanzado el límite de ayuda de Estado autorizado por Bruselas (hasta el 70 % del aumento de precio), con 665 millones en despliegue; las comunidades autónomas pueden completar hasta el 100 % del sobrecoste. El Ministerio no ha anunciado ampliaciones más allá de enero. Qué puede significar: el gasóleo de enero no tendrá el salto de precio que se temía; conviene que los ganaderos guarden las facturas para la devolución.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-21",
+          "fuente": "MAPA; Agronews Castilla y León",
+          "url": "https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2026/26-12-21-cm-ampliaci-n-medidas-oriente-medio.pdf"
+        },
+        {
+          "titular": "El euríbor vuelve a subir, al 3,368 %",
+          "ambito": "UE",
+          "resumen": "El euríbor a 12 meses subió el miércoles 0,016 puntos, hasta el 3,368 %, y la media provisional de diciembre queda en el 3,326 %.",
+          "detalle": "La media de diciembre sigue por encima de la de noviembre, así que los préstamos variables que se revisen en enero subirán. El tipo de depósito del BCE está en el 2,75 % desde el 23 de diciembre. Qué puede significar: para inversiones de 2027, sigue siendo buen momento para comparar ofertas a tipo fijo.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-23",
+          "fuente": "Euribor.com.es",
+          "url": "https://euribor.com.es/euribor-diciembre-2026/"
+        }
+      ]
+    }
+  ],
+  "anguloComercial": [
+    "Cuenta la prórroga de la ayuda al gasóleo hasta el 31 de enero: muchos ganaderos daban por hecho que terminaba en diciembre. Recuerda guardar facturas para la devolución.",
+    "Con la soja y la harina otra vez al alza por Brasil y el EUDR a punto de aplicarse (30 de diciembre), ofrece cerrar la proteína del primer trimestre.",
+    "Pregunta cómo les ha ido la renovación de contratos de leche de diciembre (en Galicia, +1,5 céntimos) y aprovecha para hablar de coste de alimentación por litro.",
+    "Con nieblas y heladas en Navidad, revisa bebederos, ventilación y camas: buen momento para hablar de prevención de mamitis y de la vigilancia de lengua azul hasta el 30."
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-30",
+      "evento": "El reglamento antideforestación (EUDR) pasa a ser obligatorio para grandes y medianas empresas (soja y derivados)",
+      "lugar": "UE",
+      "url": "https://www.campogalego.es/comienza-a-aplicarse-el-reglamento-de-la-ue-contra-la-importacion-de-soja-madera-o-carne-de-vacuno-procedente-de-zonas-deforestadas/"
+    },
+    {
+      "fecha": "2026-12-30",
+      "evento": "Álava, Bizkaia y parte de Gipuzkoa entran en el periodo estacionalmente libre de vectores de lengua azul",
+      "lugar": "País Vasco"
+    },
+    {
+      "fecha": "2026-12-31",
+      "evento": "Fin de la vacunación frente a la dermatosis nodular en Cataluña y Aragón (y en el Pirineo francés)",
+      "lugar": "Cataluña, Aragón, Francia",
+      "url": "https://www.agronewscastillayleon.com/dermatosis-nodular-contagiosa-fin-vacunacion-espana"
+    },
+    {
+      "fecha": "2027-01-05",
+      "evento": "Primera subasta Global Dairy Trade del año",
+      "lugar": "Internacional",
+      "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/"
+    },
+    {
+      "fecha": "hasta el 31 ene 2027",
+      "evento": "Prorrogada la ayuda de hasta 20 c/l al gasóleo agrícola (devolución del impuesto de hidrocarburos)",
+      "lugar": "España",
+      "url": "https://www.agronewscastillayleon.com/ayuda-gasoleo-agricola-enero-2027"
+    }
+  ]
+}
