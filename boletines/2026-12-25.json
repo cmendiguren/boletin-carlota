@@ -1,0 +1,330 @@
+{
+  "fecha": "2026-12-25",
+  "titulo": "Boletín Carlota – viernes 25 de diciembre de 2026",
+  "ejemplo": false,
+  "generado": "2026-12-25T07:15:00+01:00",
+  "semaforo": {
+    "nivel": "amarillo",
+    "motivo": "Día de Navidad sin focos nuevos publicados en el País Vasco ni en Navarra, pero la lengua azul mantiene circulación confirmada en ambas comunidades hasta el periodo libre de vectores del 30 de diciembre."
+  },
+  "destacados": [
+    "Los pastores de latxa de Navarra, Álava y Gipuzkoa (EHNE y UAGA) piden a la industria un precio mínimo de 1,51 €/l: dicen que producir les cuesta entre 1,37 y 1,62 €/l.",
+    "El MAPA confirma el fin de toda la vacunación frente a la dermatosis nodular el 31 de diciembre; en Navarra y Gipuzkoa ya rige desde octubre el periodo de carencia de ocho meses.",
+    "El Brent cierra la Nochebuena casi plano, en 90,80 $, tras caer más de un 3 % el miércoles; siguen los ataques a petroleros frente a Omán."
+  ],
+  "margen": {
+    "tendencia": "se mantiene",
+    "texto": "Sin datos nuevos de precio de leche ni de piensos por las fiestas: el gasóleo se estabiliza en torno a 90 $ el Brent y la ayuda sigue hasta enero, pero la soja quedó al alza antes de Navidad. Margen apretado, sin cambios."
+  },
+  "precios": [
+    {
+      "producto": "Leche de vaca en origen, media España (INFOLAC/MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,484 €/l en octubre (julio, 0,465; hace un año, 0,542)",
+      "fecha": "octubre 2026 (publicado el 12 dic)",
+      "fuente": "AgroCLM (INFOLAC, MAPA)",
+      "url": "https://www.agroclm.com/2026/12/12/el-precio-de-la-leche-de-vaca-remonta-en-otono/"
+    },
+    {
+      "producto": "Leche de vaca en origen, País Vasco (INFOLAC/MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,507 €/l en octubre (septiembre, 0,502). Navarra no aparece en la información publicada",
+      "fecha": "octubre 2026 (publicado el 12 dic)",
+      "fuente": "Moncloa.com (INFOLAC, MAPA)",
+      "url": "https://www.moncloa.com/2026/12/12/precio-leche-vacuno-explotaciones-3485773"
+    },
+    {
+      "producto": "Leche de vaca en origen, Asturias (SADEI)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,494 €/l en octubre (−9,1 % sobre octubre de 2025)",
+      "fecha": "octubre 2026 (publicado el 9 dic)",
+      "fuente": "eDairy News Español (SADEI)",
+      "url": "https://es.edairynews.com/espana-menos-productores-misma-leche/"
+    },
+    {
+      "producto": "Leche de vaca, Lonja de León",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,475 €/l (sin cambios la semana del 14 al 18 dic)",
+      "fecha": "referencia del 9 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de León)",
+      "url": "https://www.agronewscastillayleon.com/precios-agrarios-14-18-diciembre-2026"
+    },
+    {
+      "producto": "Futuros EEX: mantequilla enero / febrero / junio 2027",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 3.778 / 3.864 / 4.111 €/t; leche líquida (dic 2026–jun 2027): 42,75–46,75 €/100 kg",
+      "fecha": "22 dic 2026",
+      "fuente": "Commodity Board News (EEX)",
+      "url": "https://commodity-board.com/butter-prices-edge-higher-on-eex-while-polish-spot-slips-2"
+    },
+    {
+      "producto": "Observatorio lácteo UE: mantequilla / leche desnatada en polvo / entera en polvo / cheddar",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 382 / 365 / 392 / 340 €/100 kg (semana anterior: 389 / 362 / 393 / 343)",
+      "fecha": "precios hasta el 20 dic 2026 (publicado el 23 dic)",
+      "fuente": "IndexBox (Observatorio del Mercado de la Leche de la UE)",
+      "url": "https://indexbox.io/es/blog/eu-dairy-prices-show-diverging-annual-trends-in-december-2026"
+    },
+    {
+      "producto": "GDT (subasta completa): índice / leche en polvo entera / desnatada / mantequilla",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: −3,0 % / 3.743 / 3.981 / 3.843 USD/t. Próxima subasta: 5 de enero",
+      "fecha": "15 dic 2026",
+      "fuente": "Cheese Reporter (datos GDT)",
+      "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/"
+    },
+    {
+      "producto": "Coste de la ración de vacuno de leche (estimación MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 314,84 €/t, +15,9 % en un año",
+      "fecha": "dato citado el 3 dic 2026",
+      "fuente": "AgroCLM (MAPA)",
+      "url": "https://www.agroclm.com/2026/12/03/el-precio-medio-en-origen-de-la-leche-de-vaca-ha-caido-un-114-por-ciento-en-el-ultimo-ano/"
+    },
+    {
+      "producto": "Lonja de Salamanca: trigo / cebada / maíz",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 244 / 239 / 244 €/t (sin cambios)",
+      "fecha": "sesión del 21 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de Salamanca)",
+      "url": "https://www.agronewscastillayleon.com/lonja-salamanca-21-diciembre-2026-precios"
+    },
+    {
+      "producto": "Lonja del Ebro: trigo / cebada / maíz",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 264 / 248 / 256 €/t. Binéfar: trigo 268, cebada 255, maíz 249",
+      "fecha": "semana del 14 al 18 dic 2026",
+      "fuente": "Agroinformación",
+      "url": "https://agroinformacion.com/el-cereal-encara-el-final-de-ano-con-una-presion-bajista-del-exterior-que-provoca-ligeros-ajustes-a-la-baja-en-la-mayoria-de-cereales/"
+    },
+    {
+      "producto": "Harina de soja 47 %, Lonja de Barcelona",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 465 €/t (−12 €/t). La soja que cumple el EUDR cotiza con unos 30 €/t de prima",
+      "fecha": "sesión del 9 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de Barcelona); Economía 3",
+      "url": "https://www.agronewscastillayleon.com/lonja-barcelona-precios-cereales-9-diciembre-2026"
+    },
+    {
+      "producto": "Chicago, marzo 2027: soja / maíz / trigo / harina de soja",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 471,89 / 175,98 / 203,29 / 382,05 USD/t (cierre del 23 dic). El 24 hubo sesión corta y el 25 el mercado está cerrado",
+      "fecha": "cierre del 23 dic 2026",
+      "fuente": "Ruralnet",
+      "url": "https://ruralnet.com.ar/mercado-granos-23-diciembre-2026/"
+    },
+    {
+      "producto": "Euronext (París), marzo 2027: trigo / maíz",
+      "valor": "236,75 / 270,25 €/t",
+      "variacion": "+1,00 / +3,75 €/t sobre el cierre anterior",
+      "fecha": "sesión del 21 dic 2026 (publicado el 22 dic)",
+      "fuente": "Agronews Castilla y León",
+      "url": "https://www.agronewscastillayleon.com/precios-euronext-trigo-maiz-colza-21-diciembre-2026"
+    },
+    {
+      "producto": "Gasóleo B (agrícola), media España",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 1,482 €/l (Navarra 1,430, Álava 1,526, Bizkaia 1,544, Gipuzkoa 1,577). La ayuda de hasta 20 c/l se prorroga hasta el 31 de enero",
+      "fecha": "20 dic 2026",
+      "fuente": "Precios del Campo (MITECO); MAPA",
+      "url": "https://preciosdelcampo.es/gasoleo-agricola/"
+    },
+    {
+      "producto": "Petróleo Brent (febrero)",
+      "valor": "90,80 USD/barril (cierre en Londres)",
+      "variacion": "+0,15 $ (+0,17 %) sobre el miércoles (90,65); WTI 80,88 $",
+      "fecha": "24 dic 2026 (sesión corta)",
+      "fuente": "Infobae (EFE)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/24/el-crudo-brent-se-mantiene-en-los-90-dolares-antes-del-paron-de-navidad/"
+    },
+    {
+      "producto": "Euríbor 12 meses",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 3,368 % (+0,016 puntos); media provisional de diciembre 3,328 %",
+      "fecha": "23 dic 2026",
+      "fuente": "Euribor.com.es",
+      "url": "https://www.euribor.com.es/2026/12/23/el-euribor-23-diciembre/"
+    },
+    {
+      "producto": "Tipo de depósito del BCE",
+      "valor": "2,75 %",
+      "variacion": "+0,25 puntos, en vigor desde el 23 de diciembre",
+      "fecha": "decisión del 17 dic 2026",
+      "fuente": "Banco Central Europeo",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+    },
+    {
+      "producto": "Euro / dólar",
+      "valor": "1,0669 $/€ (16:00 GMT)",
+      "variacion": "1,0702 en la sesión anterior; cambio oficial del BCE 1,0678. Presionado por la inflación PCE de EE. UU. (3,8 %)",
+      "fecha": "23 dic 2026",
+      "fuente": "ABC Color (EFE)",
+      "url": "https://www.abc.com.py/internacionales/2026/12/23/el-euro-baja-ante-la-publicacion-de-datos-economicos-de-eeuu-en-vispera-de-nochebuena/?outputType=amp"
+    },
+    {
+      "producto": "Urea / UAN (media mensual)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 957,5 / 1.464,7 USD/t N",
+      "fecha": "octubre 2026 (publicado el 17 nov)",
+      "fuente": "Agrodigital (AMIS/CRU)",
+      "url": "https://www.agrodigital.com/2026/11/17/precios-fertilizantes/"
+    }
+  ],
+  "secciones": [
+    {
+      "id": "sanidad",
+      "titulo": "Sanidad animal",
+      "items": [
+        {
+          "titular": "Dermatosis nodular: el 31 de diciembre termina la vacunación en toda España; Navarra y Gipuzkoa siguen en carencia",
+          "ambito": "España",
+          "resumen": "El MAPA confirmó el 22 de diciembre que la vacunación en Cataluña y Aragón acaba el 31 de diciembre y que desde el 1 de enero estará prohibido vacunar allí. En Navarra y Gipuzkoa se dejó de vacunar el 30 de septiembre y rige un periodo de carencia de ocho meses desde el 1 de octubre.",
+          "detalle": "La retirada en dos fases la aprobó el Comité RASVE el 29 de septiembre, coordinada con Francia y Andorra; Francia también deja de vacunar en los departamentos pirenaicos el 31 de diciembre. Dejar de vacunar no devuelve automáticamente el estatus de zona libre: hay que demostrar ausencia de enfermedad con vigilancia clínica y de laboratorio. Durante la carencia los movimientos de ganado y productos desde las zonas afectadas siguen con condiciones sanitarias, y el MAPA ha publicado un documento con los requisitos. En España hubo 20 focos (18 en Girona y 2 en Huesca); el último, el 3 de marzo de 2026. Qué puede significar: para compras o ventas de animales con Navarra o Gipuzkoa hasta mayo de 2027, conviene confirmar con la OCA los requisitos de movimiento.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-22",
+          "fuente": "Agronews Castilla y León (MAPA)",
+          "url": "https://www.agronewscastillayleon.com/dermatosis-nodular-contagiosa-fin-vacunacion-espana"
+        },
+        {
+          "titular": "Lengua azul: sin informe nuevo del MAPA; País Vasco y Navarra siguen con circulación",
+          "ambito": "España",
+          "resumen": "No hay actualización desde el informe semanal del 22 de diciembre. El País Vasco y Navarra siguen entre las comunidades con circulación confirmada del virus.",
+          "detalle": "El último informe añadió un foco de serotipos 1 y 4 en ciervos de Ciudad Real y uno de serotipo 3 en vacuno en Zaragoza. Con la previsión de heladas débiles en la mitad norte (ver Agrario), la actividad del Culicoides debería seguir bajando. Qué puede significar: mantener desinsectación y vigilancia de fiebre, cojeras o lesiones en morro hasta el periodo libre de vectores del 30 de diciembre.",
+          "soloLargo": true,
+          "afectaMiZona": true,
+          "fecha": "2026-12-23",
+          "fuente": "CLM24 (MAPA)",
+          "url": "https://clm24.es/provincias/ciudad-real/lengua-azul-agricultura-confirma-nuevo-foco-ciudad-real/20261223185947487318.html"
+        }
+      ]
+    },
+    {
+      "id": "ganadero",
+      "titulo": "Sector ganadero",
+      "items": [
+        {
+          "titular": "Pastores de latxa de Navarra, Álava y Gipuzkoa piden un precio mínimo de 1,51 €/l",
+          "ambito": "local",
+          "resumen": "En rueda de prensa en Pamplona, EHNE y UAGA pidieron a la industria 0,126 €/grado (1,51 €/l para leche de 12 grados). Calculan que producir cuesta entre 1,37 y 1,62 €/l y avisan de que muchos pastores dejarán de ordeñar.",
+          "detalle": "Tras las subidas de 2023-2024 (15–20 %), los precios se han mantenido o han bajado algo. Piden a la distribución que diferencie los quesos con DO Idiazabal y Roncal y reparta mejor el valor añadido, y a la Administración más control y aplicar mejor la ley de la cadena en el ovino de leche. Pedirán convocar el Foro de la oveja latxa a principios de 2027. Intervinieron Alfredo Irure y Felipe Etxetxikia (EHNE), Edurne Basterra (UAGA) y Naroa Irure (EHNE Gipuzkoa). Qué puede significar: no es vacuno, pero muchas granjas mixtas de la zona tienen latxa; la presión sobre márgenes y la ley de la cadena es el mismo debate que en la leche de vaca.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-23",
+          "fuente": "Demócrata",
+          "url": "https://www.democrata.es/en/agriculture-food/sheep-milk-producers-of-latxa-demand-prices-that-cover-their-production-costs/"
+        },
+        {
+          "titular": "EE. UU.: el auge de la proteína dispara la producción y deja excedentes de mantequilla y queso",
+          "ambito": "mundo",
+          "resumen": "Con el mayor censo de vacas de leche en 33 años, EE. UU. produce más leche para cubrir la demanda de proteína; la mantequilla y el queso estadounidenses cotizan alrededor de un 12 % y un 7–12 % por debajo de los europeos y neozelandeses.",
+          "detalle": "La grasa pesa cada vez menos en el valor de la leche: en la leche de clase III baja a cerca del 35 % del valor (47 % el año pasado y 62 % en 2024) y en la clase IV caería por debajo del 30 %. En octubre las industrias fabricaron más concentrado de proteína láctea que leche desnatada en polvo por tercera vez este año, y la leche desnatada en polvo marcó máximos históricos en 2026. Qué puede significar: la mantequilla barata de EE. UU. compite con la europea en exportación, lo que ayuda a explicar por qué la grasa no encuentra suelo en la UE mientras la proteína aguanta.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-23",
+          "fuente": "top agrar (Dairy Herd Management)",
+          "url": "https://www.topagrar.com/panorama/news/usa-protein-boom-fuhrt-zu-massiven-uberschussen-bei-butter-und-kase-20032582.html"
+        }
+      ]
+    },
+    {
+      "id": "agrario",
+      "titulo": "Agrario",
+      "items": [
+        {
+          "titular": "Tiempo: Navidad estable con heladas en el interior; el domingo 27, lluvia débil y bajada de temperaturas",
+          "ambito": "local",
+          "resumen": "AEMET prevé para hoy tiempo estable, con nieblas matinales y heladas en mesetas y montaña. El sábado 26 aumentarán las nubes en el Cantábrico por un frente, y el domingo 27 habrá lluvias débiles, nieve por encima de 1.400–1.600 m y más cierzo.",
+          "detalle": "Para el lunes 28 la previsión es incierta: posibles heladas débiles generalizadas en la mitad norte y algo de lluvia débil en el Cantábrico, con nieve en zonas altas. El aviso es del 22 de diciembre y no detalla valores por comunidad; conviene revisar los avisos de Euskalmet. Qué puede significar: buen fin de semana para revisar bebederos ante las heladas y para aprovechar los días secos en el manejo de purines y camas antes de la lluvia del domingo.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-22",
+          "fuente": "AEMET",
+          "url": "https://www.aemet.es/es/eltiempo/prediccion/destacados/p5_t/pdf/20261222132546_p51tesp1.pdf"
+        },
+        {
+          "titular": "Cereales y soja: mercados cerrados por Navidad; Euronext seguía firme en maíz",
+          "ambito": "UE",
+          "resumen": "Chicago tuvo sesión corta el 24 y hoy está cerrado. En Euronext, el último dato publicado (21 de diciembre) dejaba el maíz de marzo en 270,25 €/t (+3,75) y el trigo en 236,75 €/t (+1).",
+          "detalle": "La soja cerró el 23 en Chicago a 471,89 $/t tras rebotar por el calor previsto en Brasil (ver boletín de ayer). Las lonjas españolas no tendrán sesión nueva hasta después de las fiestas. Qué puede significar: sin novedad de precios hasta la semana que viene; el maíz europeo sigue algo más caro que hace dos semanas.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-22",
+          "fuente": "Agronews Castilla y León (Euronext)",
+          "url": "https://www.agronewscastillayleon.com/precios-euronext-trigo-maiz-colza-21-diciembre-2026"
+        }
+      ]
+    },
+    {
+      "id": "geopolitica",
+      "titulo": "Geopolítica",
+      "items": [
+        {
+          "titular": "Petróleo (actualización): el Brent se estabiliza en 90,80 $ antes del parón de Navidad",
+          "ambito": "mundo",
+          "resumen": "El Brent de febrero cerró el jueves en Londres a 90,80 $ (+0,17 %), tras caer más de un 3 % el miércoles cuando Trump descartó una acción militar inmediata contra Irán. El WTI bajó a 80,88 $.",
+          "detalle": "El jueves fueron atacados dos petroleros frente a Omán y continúan las reivindicaciones hutíes contra instalaciones saudíes, pero las reservas de crudo de EE. UU. subieron en 828.000 barriles, en contra de lo previsto, lo que refuerza la idea de oferta suficiente. Un analista de BankPro advierte de que el mercado sigue «vulnerable» a cualquier pérdida real de suministro. Qué puede significar: el gasóleo no debería subir en los próximos días, pero el riesgo de repunte sigue ahí; la ayuda de hasta 20 c/l cubre hasta el 31 de enero.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-24",
+          "fuente": "Infobae (EFE)",
+          "url": "https://www.infobae.com/america/mundo/2026/12/24/el-petroleo-cerro-a-la-baja-luego-de-que-trump-descartara-una-accion-militar-inmediata-contra-iran/"
+        }
+      ]
+    },
+    {
+      "id": "rentabilidad",
+      "titulo": "Rentabilidad",
+      "items": [
+        {
+          "titular": "El euro baja a 1,067 $ tras la inflación de EE. UU.",
+          "ambito": "UE",
+          "resumen": "El euro cotizaba el miércoles a 1,0669 $ (1,0702 el día anterior) después de que el índice PCE de EE. UU. subiera un 3,8 % en noviembre, algo más de lo previsto. El cambio oficial del BCE fue 1,0678.",
+          "detalle": "El dato refuerza la expectativa de que la Reserva Federal mantenga los tipos altos, lo que sostiene al dólar. Qué puede significar: un euro más débil encarece la soja y el maíz importados, que se pagan en dólares, aunque favorece las exportaciones europeas de lácteos.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-23",
+          "fuente": "ABC Color (EFE)",
+          "url": "https://www.abc.com.py/internacionales/2026/12/23/el-euro-baja-ante-la-publicacion-de-datos-economicos-de-eeuu-en-vispera-de-nochebuena/?outputType=amp"
+        }
+      ]
+    }
+  ],
+  "anguloComercial": [
+    "Si visitas granjas mixtas con latxa, saca la reivindicación de 1,51 €/l: es buena entrada para hablar de coste por litro y de eficiencia de la ración también en las vacas.",
+    "Recuerda a quien compre o venda novillas con Navarra o Gipuzkoa que sigue el periodo de carencia de la dermatosis nodular hasta mayo: que confirme requisitos con la OCA.",
+    "Con heladas este fin de semana y lluvia el domingo, revisa bebederos y camas, y aprovecha para hablar de prevención de mamitis y cojeras en invierno.",
+    "La mantequilla barata de EE. UU. explica por qué la grasa no remonta: buen argumento para orientar la ración hacia la proteína y los sólidos que mejor paga la industria."
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-30",
+      "evento": "El reglamento antideforestación (EUDR) pasa a ser obligatorio para grandes y medianas empresas (soja y derivados)",
+      "lugar": "UE",
+      "url": "https://www.campogalego.es/comienza-a-aplicarse-el-reglamento-de-la-ue-contra-la-importacion-de-soja-madera-o-carne-de-vacuno-procedente-de-zonas-deforestadas/"
+    },
+    {
+      "fecha": "2026-12-30",
+      "evento": "Álava, Bizkaia y parte de Gipuzkoa entran en el periodo estacionalmente libre de vectores de lengua azul",
+      "lugar": "País Vasco"
+    },
+    {
+      "fecha": "2026-12-31",
+      "evento": "Fin de la vacunación frente a la dermatosis nodular en Cataluña y Aragón (y en el Pirineo francés)",
+      "lugar": "Cataluña, Aragón, Francia",
+      "url": "https://www.agronewscastillayleon.com/dermatosis-nodular-contagiosa-fin-vacunacion-espana"
+    },
+    {
+      "fecha": "2027-01-05",
+      "evento": "Primera subasta Global Dairy Trade del año",
+      "lugar": "Internacional",
+      "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/"
+    },
+    {
+      "fecha": "hasta el 31 ene 2027",
+      "evento": "Prorrogada la ayuda de hasta 20 c/l al gasóleo agrícola (devolución del impuesto de hidrocarburos)",
+      "lugar": "España",
+      "url": "https://www.agronewscastillayleon.com/ayuda-gasoleo-agricola-enero-2027"
+    }
+  ]
+}
