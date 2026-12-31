@@ -1,0 +1,357 @@
+{
+  "fecha": "2026-12-31",
+  "titulo": "Boletín Carlota – jueves 31 de diciembre de 2026",
+  "ejemplo": false,
+  "generado": "2026-12-31T07:30:00+01:00",
+  "semaforo": {
+    "nivel": "amarillo",
+    "motivo": "Sin focos nuevos publicados en la zona y sin informe nuevo de lengua azul desde el 22 de diciembre; la circulación sigue confirmada en País Vasco y Navarra, y la costa guipuzcoana y el norte de Navarra siguen fuera del periodo estacionalmente libre."
+  },
+  "destacados": [
+    "Dermatosis nodular: hoy termina la vacunación en España y desde mañana Aragón pasa a nivel I, con movimientos de bovino más fáciles (examen clínico y vacuna de hace 28 días como mínimo).",
+    "Desde el 1 de enero es obligatorio anotar los tratamientos fitosanitarios en formato electrónico (cuaderno digital), también en maíz forrajero y praderas.",
+    "El Brent baja a 87 $ y el gasóleo agrícola a 1,469 €/l de media (Navarra 1,409); el euro sigue cayendo, a 1,06 $."
+  ],
+  "margen": {
+    "tendencia": "se mantiene",
+    "texto": "Sin precio nuevo de la leche y futuros de mantequilla estables. El gasóleo baja y el cereal en origen no se mueve, pero el euro débil encarece la soja: margen apretado y sin cambios claros."
+  },
+  "precios": [
+    {
+      "producto": "Leche de vaca en origen, media España (INFOLAC/MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,484 €/l en octubre (julio, 0,465; hace un año, 0,542)",
+      "fecha": "octubre 2026 (publicado el 12 dic)",
+      "fuente": "AgroCLM (INFOLAC, MAPA)",
+      "url": "https://www.agroclm.com/2026/12/12/el-precio-de-la-leche-de-vaca-remonta-en-otono/"
+    },
+    {
+      "producto": "Leche de vaca en origen, País Vasco (INFOLAC/MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,507 €/l en octubre (septiembre, 0,502). Navarra no aparece en la información publicada",
+      "fecha": "octubre 2026 (publicado el 12 dic)",
+      "fuente": "Moncloa.com (INFOLAC, MAPA)",
+      "url": "https://www.moncloa.com/2026/12/12/precio-leche-vacuno-explotaciones-3485773"
+    },
+    {
+      "producto": "Leche de vaca, Lonja de León",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 0,475 €/l (sin cambios la semana del 14 al 18 dic)",
+      "fecha": "referencia del 9 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de León)",
+      "url": "https://www.agronewscastillayleon.com/precios-agrarios-14-18-diciembre-2026"
+    },
+    {
+      "producto": "Precio garantizado FrieslandCampina (Países Bajos), enero 2027",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 46,75 €/100 kg (−0,71 € frente a diciembre)",
+      "fecha": "publicado el 28 dic 2026",
+      "fuente": "Nieuwe Oogst",
+      "url": "https://www.nieuweoogst.nl/nieuws/2026/12/28/frieslandcampina-garantieprijs-stabiel-het-nieuwe-jaar-in"
+    },
+    {
+      "producto": "Futuros EEX: mantequilla enero / diciembre 2027",
+      "valor": "3.800 / 4.650 €/t",
+      "variacion": "sin cambios en la sesión; la curva sube a lo largo de 2027 (segundo semestre por encima de 4.200). Leche líquida primer semestre 2027: 42,92–46,75 €/100 kg, sin cambios",
+      "fecha": "sesión del 29 dic 2026 (publicado el 30 dic)",
+      "fuente": "Commodity Board News (EEX)",
+      "url": "https://commodity-board.com/butter-prices-steady-on-eex-while-polish-fca-values-ease-2"
+    },
+    {
+      "producto": "Observatorio lácteo UE: mantequilla / leche desnatada en polvo / entera en polvo / cheddar",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 382 / 365 / 392 / 340 €/100 kg (semana anterior: 389 / 362 / 393 / 343)",
+      "fecha": "precios hasta el 20 dic 2026 (publicado el 23 dic)",
+      "fuente": "IndexBox (Observatorio del Mercado de la Leche de la UE)",
+      "url": "https://indexbox.io/es/blog/eu-dairy-prices-show-diverging-annual-trends-in-december-2026"
+    },
+    {
+      "producto": "GDT (subasta completa): índice / leche en polvo entera / desnatada / mantequilla",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: −3,0 % / 3.743 / 3.981 / 3.843 USD/t. Próxima subasta: 5 de enero",
+      "fecha": "15 dic 2026",
+      "fuente": "Cheese Reporter (datos GDT)",
+      "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/"
+    },
+    {
+      "producto": "Coste de la ración de vacuno de leche (estimación MAPA)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 314,84 €/t, +15,9 % en un año",
+      "fecha": "dato citado el 3 dic 2026",
+      "fuente": "AgroCLM (MAPA)",
+      "url": "https://www.agroclm.com/2026/12/03/el-precio-medio-en-origen-de-la-leche-de-vaca-ha-caido-un-114-por-ciento-en-el-ultimo-ano/"
+    },
+    {
+      "producto": "Lonja de León: trigo pienso / cebada / maíz",
+      "valor": "233 / 228 / 252 €/t",
+      "variacion": "sin cambios; última sesión del año",
+      "fecha": "sesión del 30 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de León)",
+      "url": "https://www.agronewscastillayleon.com/206893"
+    },
+    {
+      "producto": "Lonja de Salamanca: trigo / cebada / maíz",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 244 / 239 / 244 €/t; sin cambios respecto al 21 dic; paja 82 €/t",
+      "fecha": "sesión del 28 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de Salamanca)",
+      "url": "https://www.agronewscastillayleon.com/lonja-salamanca-28-diciembre-2026"
+    },
+    {
+      "producto": "Lonja del Ebro: trigo / cebada / maíz",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 264 / 248 / 256 €/t. Binéfar: trigo 268, cebada 255, maíz 249",
+      "fecha": "semana del 14 al 18 dic 2026",
+      "fuente": "Agroinformación",
+      "url": "https://agroinformacion.com/el-cereal-encara-el-final-de-ano-con-una-presion-bajista-del-exterior-que-provoca-ligeros-ajustes-a-la-baja-en-la-mayoria-de-cereales/"
+    },
+    {
+      "producto": "Harina de soja 47 %, Lonja de Barcelona",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 465 €/t (−12 €/t). La soja que cumple el EUDR cotiza con unos 30 €/t de prima",
+      "fecha": "sesión del 9 dic 2026",
+      "fuente": "Agronews Castilla y León (Lonja de Barcelona); Economía 3",
+      "url": "https://www.agronewscastillayleon.com/lonja-barcelona-precios-cereales-9-diciembre-2026"
+    },
+    {
+      "producto": "Euronext (París): trigo marzo 2027",
+      "valor": "237,75 €/t",
+      "variacion": "+1,5 % en la sesión; llegó a 239,25 €/t, máximo en más de tres semanas",
+      "fecha": "29 dic 2026",
+      "fuente": "Investing.com (Reuters)",
+      "url": "https://es.investing.com/news/commodities-news/el-trigo-de-euronext-sube-mientras-el-euro-cae-a-minimos-de-21-meses-93CH-3975601"
+    },
+    {
+      "producto": "Chicago (CBOT), marzo 2027: trigo / maíz / soja / harina de soja",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 201,45 / 175,49 / 463,44 / 375,55 USD/t (sesión del 29 dic, +1,9 / +1,8 / +0,6 % / +3,20 USD/t). No hay cierre del 30 dic publicado",
+      "fecha": "29 dic 2026",
+      "fuente": "Ruralnet (BCR)",
+      "url": "https://ruralnet.com.ar/mercado-granos-29-diciembre-2026/"
+    },
+    {
+      "producto": "Gasóleo B (agrícola), media España",
+      "valor": "1,469 €/l",
+      "variacion": "Navarra 1,409, Álava 1,523, Bizkaia 1,544, Gipuzkoa 1,560 €/l (el 20 dic: media 1,482; Navarra 1,430). Gasóleo A: 1,606 €/l, −3,25 % en la semana del 21 dic. Ayuda de hasta 20 c/l prorrogada hasta el 31 de enero",
+      "fecha": "30 dic 2026 (gasóleo A: semana del 21 dic)",
+      "fuente": "Precios del Campo (MITECO); Hoy Aragón (Boletín Petrolero UE)",
+      "url": "https://preciosdelcampo.es/gasoleo-agricola/"
+    },
+    {
+      "producto": "Petróleo Brent",
+      "valor": "87,1 USD/barril",
+      "variacion": "−2,53 % al cierre europeo (WTI 76,8 $, −2,6 %)",
+      "fecha": "30 dic 2026",
+      "fuente": "Demócrata (Europa Press)",
+      "url": "https://www.democrata.es/economia/el-ibex-35-cierra-en-19-568-puntos-y-deja-los-19-600-para-la-ultima-sesion-del-ano/"
+    },
+    {
+      "producto": "Euríbor 12 meses",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato publicado: 3,373 % (−0,007 puntos); media provisional de diciembre 3,333 %",
+      "fecha": "semana del 28 dic 2026",
+      "fuente": "Euribor.com.es",
+      "url": "https://www.euribor.com.es/2026/12/28/euribor-hoy-28-diciembre-2026/"
+    },
+    {
+      "producto": "Tipo de depósito del BCE",
+      "valor": "2,75 %",
+      "variacion": "+0,25 puntos, en vigor desde el 23 de diciembre",
+      "fecha": "decisión del 17 dic 2026",
+      "fuente": "Banco Central Europeo",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.es.html"
+    },
+    {
+      "producto": "Euro / dólar",
+      "valor": "1,0599 $/€",
+      "variacion": "vuelve a ceder (1,0642 el 29 dic); mínimos de 21 meses",
+      "fecha": "30 dic 2026",
+      "fuente": "Demócrata (Europa Press)",
+      "url": "https://www.democrata.es/economia/el-ibex-35-cierra-en-19-568-puntos-y-deja-los-19-600-para-la-ultima-sesion-del-ano/"
+    },
+    {
+      "producto": "Urea / UAN (media mensual)",
+      "valor": "sin actualización hoy",
+      "variacion": "último dato: 957,5 / 1.464,7 USD/t N",
+      "fecha": "octubre 2026 (publicado el 17 nov)",
+      "fuente": "Agrodigital (AMIS/CRU)",
+      "url": "https://www.agrodigital.com/2026/11/17/precios-fertilizantes/"
+    }
+  ],
+  "secciones": [
+    {
+      "id": "sanidad",
+      "titulo": "Sanidad animal",
+      "items": [
+        {
+          "titular": "Dermatosis nodular: la UE pasa a nivel I las zonas vacunadas de Aragón desde el 1 de enero; hoy termina la vacunación en España",
+          "ambito": "España",
+          "resumen": "La Comisión Europea autoriza que las zonas de Aragón en nivel II pasen a nivel I desde mañana, lo que facilita mover bovino dentro de España y a otros países de la UE. Hoy acaba la campaña de vacunación y empiezan ocho meses de vigilancia clínica y de laboratorio.",
+          "detalle": "Para mover animales se seguirá exigiendo examen clínico favorable en la explotación de origen; los vacunados deben llevar al menos 28 días desde la vacuna y estar dentro del periodo de inmunidad, y los no vacunados sin inmunidad materna pueden necesitar pruebas negativas según el destino. Siguen las restricciones a productos reproductivos, cueros y pieles, y la limpieza y desinfección de camiones. La campaña aragonesa cubrió 324.621 bovinos de 2.159 explotaciones, con más del 95 % vacunado; los últimos focos en España fueron en Fiscal (Huesca), en febrero y marzo de 2026. Cinco municipios de Valdejalón (Bardallur, La Muela, Plasencia de Jalón, Rueda de Jalón y Urrea de Jalón) siguen en la franja de vigilancia perivacunal de 20 km. Las noticias no mencionan Navarra, que también vacunó en algunas comarcas: conviene confirmar con el Gobierno de Navarra si cambia algo allí. Qué puede significar: se normaliza el comercio de novillas y terneros con Aragón, pero con papeles sanitarios en regla.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-30",
+          "fuente": "Moncloa.com; El Alto Jalón",
+          "url": "https://www.elaltojalon.es/texto-diario/mostrar/6149418/union-europea-rebaja-restricciones-dermatosis-nodular-aragon-casi-diez-meses-nuevos-focos-enfermedad"
+        }
+      ]
+    },
+    {
+      "id": "ganadero",
+      "titulo": "Sector ganadero",
+      "items": [
+        {
+          "titular": "Feria de Torrelavega: las vacas de leche bajan, con poca oferta y poca demanda de recría",
+          "ambito": "España",
+          "resumen": "En la feria del 30 de diciembre las vacas de leche se vendieron entre 1.500 y 3.100 € según el parto, con precios a la baja; en recría frisona apenas hubo oferta ni compradores y quedaron lotes sin vender.",
+          "detalle": "Se presentaron 340 cabezas, casi todas terneros de hasta tres meses (297). Novillas de primer parto: 1.500 € (Valles-Reocín), 1.800 € (Solares), 2.200 € (Soba) y 2.750 € (Lugo); de segundo parto, 2.100–3.100 €, y una de tercer parto a 3.100 € (Solórzano). La lonja atribuye la bajada a la poca oferta, la demanda floja, la calidad media de los animales y el parón de las fiestas. Qué puede significar: buen momento para quien quiera comprar reposición, y mala señal para quien venda vacas de desvieje o novillas en enero; con la reapertura de ferias en Asturias y Cantabria el 1 de enero puede recuperarse el movimiento.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-30",
+          "fuente": "UGAM-COAG",
+          "url": "https://www.ugamcoag.org/feria-celebrada-el-dia-30-de-diciembre-de-2026/"
+        },
+        {
+          "titular": "Futuros lácteos estables en EEX: mantequilla a 3.800 €/t para enero y subiendo a lo largo de 2027",
+          "ambito": "UE",
+          "resumen": "En la sesión del 29 de diciembre la mantequilla de enero se quedó en 3.800 €/t y la de diciembre de 2027 en 4.650 €/t; los futuros de leche líquida del primer semestre, entre 42,92 y 46,75 €/100 kg, sin cambios.",
+          "detalle": "La curva de la mantequilla sube de forma constante mes a mes, y los contratos del segundo semestre de 2027 superan los 4.200 €/t; el mercado prevé que enero-marzo se mueva entre 3.800 y 4.025 €/t. El precio en Polonia (FCA) se mantiene en torno a 4 €/kg. Qué puede significar: el mercado no espera una caída del precio de la leche en el primer trimestre y apunta a una mejora gradual hacia el verano.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-30",
+          "fuente": "Commodity Board News (EEX)",
+          "url": "https://commodity-board.com/butter-prices-steady-on-eex-while-polish-fca-values-ease-2"
+        }
+      ]
+    },
+    {
+      "id": "agrario",
+      "titulo": "Agrario",
+      "items": [
+        {
+          "titular": "Desde mañana es obligatorio registrar los tratamientos fitosanitarios en formato electrónico",
+          "ambito": "España",
+          "resumen": "A partir del 1 de enero de 2027, todos los tratamientos fitosanitarios deben anotarse en formato electrónico «legible por máquina», sin excepción por tamaño de explotación, en un plazo máximo de 30 días desde la aplicación.",
+          "detalle": "Hay que registrar producto, plaga, fecha y dosis, parcela y cultivo, aplicador, asesor si lo hay, equipo y valoración del tratamiento. Sirve el Cuaderno Digital de Explotación Agrícola (CUE) del Ministerio, su plantilla Excel o cualquier programa que cumpla los requisitos. El registro de fertilización, vigente desde 2026, puede seguir en papel o en digital; quedan exentas, entre otras, las explotaciones de hasta 5 ha de cultivo y las de solo pastos que no se abonan. Compartir los datos con la comunidad autónoma es en general voluntario. Fuente: guía práctica de UPA. Qué puede significar: las granjas de leche que siembran maíz forrajero o praderas y tratan con herbicidas tienen que tener el cuaderno digital al día desde ya.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-30",
+          "fuente": "Lanza Digital (UPA)",
+          "url": "https://www.lanzadigital.com/castilla-la-mancha/upa-aclara-las-dudas-con-el-cuaderno-de-campo-que-cambia-el-1-de-enero-de-2027/"
+        },
+        {
+          "titular": "La Lonja de León cierra 2026 sin cambios en el cereal y con un balance «muy negativo»",
+          "ambito": "España",
+          "resumen": "En la última sesión del año, el trigo pienso se quedó en 233 €/t, la cebada en 228 y el maíz en 252. La lonja califica 2026 de muy negativo para el cereal por los costes, la sequía y precios que no cubren costes.",
+          "detalle": "La lonja atribuye el encarecimiento de fertilizantes y gasóleo a la guerra entre EE. UU. e Irán y al cierre de Ormuz, y suma una mala cosecha española por sequía y calor. No cuantifica la caída de la cosecha. En París, el trigo de marzo subió el martes un 1,5 %, hasta 237,75 €/t, su máximo en más de tres semanas, ayudado por el euro débil que abarata el grano europeo para exportar. Qué puede significar: el cereal en origen está estable y no apunta a subidas fuertes del pienso en enero; los agricultores que suministran forraje o grano a las granjas buscarán mejores precios en la próxima campaña.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-30",
+          "fuente": "Agronews Castilla y León (Lonja de León); Investing.com",
+          "url": "https://www.agronewscastillayleon.com/206893"
+        }
+      ]
+    },
+    {
+      "id": "geopolitica",
+      "titulo": "Geopolítica",
+      "items": [
+        {
+          "titular": "El Brent cae a 87 dólares pese a la tensión con Irán y Cuba",
+          "ambito": "mundo",
+          "resumen": "El petróleo Brent cerró el miércoles en Europa en 87,1 $ (−2,53 %), aunque, según Axios, Trump estudia operaciones militares a gran escala contra Irán en las próximas semanas y EE. UU. no descarta otro ataque a Cuba.",
+          "detalle": "El tráfico por el estrecho de Ormuz sigue muy perturbado desde la ofensiva de febrero; el presidente iraní, Masoud Pezeshkian, pidió estabilidad regional compartida. Sobre Cuba, el Departamento de Estado pidió a los estadounidenses en la isla que se queden donde están, y China advirtió contra el abuso de la fuerza. La crónica no da una causa clara de la bajada del crudo; el volumen de fin de año es bajo. Qué puede significar: por ahora la tensión no sube el gasóleo, pero un ataque a Irán podría cambiarlo rápidamente.",
+          "soloLargo": false,
+          "afectaMiZona": false,
+          "fecha": "2026-12-30",
+          "fuente": "Demócrata (Europa Press)",
+          "url": "https://www.democrata.es/economia/el-ibex-35-cierra-en-19-568-puntos-y-deja-los-19-600-para-la-ultima-sesion-del-ano/"
+        }
+      ]
+    },
+    {
+      "id": "rentabilidad",
+      "titulo": "Rentabilidad",
+      "items": [
+        {
+          "titular": "El gasóleo agrícola baja: 1,469 €/l de media y 1,409 €/l en Navarra",
+          "ambito": "local",
+          "resumen": "El gasóleo B cotizaba ayer a 1,469 €/l de media en España (1,482 el 20 de diciembre). Navarra está en 1,409; Álava, 1,523; Bizkaia, 1,544; y Gipuzkoa, 1,560 €/l.",
+          "detalle": "El gasóleo A de automoción cayó un 3,25 % en la semana del 21 de diciembre, hasta 1,606 €/l, la mayor bajada semanal del año según el Boletín Petrolero de la UE. Aun así, el gasóleo agrícola sigue unos 34 céntimos (+29,8 %) por encima de su precio antes de la guerra de Irán (1,132 €/l el 27 de febrero). La ayuda de hasta 20 c/l sigue hasta el 31 de enero. Qué puede significar: alivio en tractores y carros mezcladores, más claro en Navarra que en Gipuzkoa; buen momento para llenar depósitos antes de que acabe la ayuda.",
+          "soloLargo": false,
+          "afectaMiZona": true,
+          "fecha": "2026-12-30",
+          "fuente": "Precios del Campo (MITECO); Hoy Aragón",
+          "url": "https://preciosdelcampo.es/gasoleo-agricola/"
+        },
+        {
+          "titular": "El euro sigue cayendo: 1,060 dólares",
+          "ambito": "UE",
+          "resumen": "El euro volvió a ceder el miércoles y cotizaba a 1,0599 $, desde 1,0642 el martes, en mínimos de 21 meses.",
+          "detalle": "La caída del euro abarata el trigo europeo para exportar (por eso subió en París), pero encarece la soja y el maíz importados, que se pagan en dólares. Qué puede significar: la bajada del petróleo compensa en parte, pero la harina de soja no se abaratará por el lado de la divisa.",
+          "soloLargo": true,
+          "afectaMiZona": false,
+          "fecha": "2026-12-30",
+          "fuente": "Demócrata (Europa Press)",
+          "url": "https://www.democrata.es/economia/el-ibex-35-cierra-en-19-568-puntos-y-deja-los-19-600-para-la-ultima-sesion-del-ano/"
+        }
+      ]
+    }
+  ],
+  "anguloComercial": [
+    "Con clientes que compran o venden novillas en Aragón: desde mañana es más fácil, pero recuérdales que el animal vacunado debe llevar 28 días desde la vacuna y examen clínico en origen.",
+    "Pregunta si tienen el cuaderno digital de fitosanitarios listo para el maíz forrajero de 2027; si no, ofrece ayuda o contacto con su técnico o cooperativa.",
+    "En Torrelavega las vacas de leche bajaron: si el cliente piensa ampliar con reposición comprada, puede ser buen momento; si vende desvieje, que espere a las ferias de enero.",
+    "Con el gasóleo bajando y la ayuda de 20 c/l hasta el 31 de enero, sugiere llenar depósito ya; el ahorro puede ir a mejorar ración o análisis de forraje."
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-31",
+      "evento": "Fin de la vacunación frente a la dermatosis nodular en España; empiezan ocho meses de vigilancia clínica y de laboratorio",
+      "lugar": "España",
+      "url": "https://www.aragondigital.es/articulo/medio-ambiente/aragon-reduce-restricciones-dermatosis-nodular-que-cambia-1-enero/202612301145181031120.html"
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "Registro electrónico obligatorio de tratamientos fitosanitarios (cuaderno digital)",
+      "lugar": "España",
+      "url": "https://www.lanzadigital.com/castilla-la-mancha/upa-aclara-las-dudas-con-el-cuaderno-de-campo-que-cambia-el-1-de-enero-de-2027/"
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "Aragón pasa a nivel I de dermatosis nodular: movimientos de bovino más flexibles en España y la UE",
+      "lugar": "Aragón",
+      "url": "https://www.moncloa.com/2026/12/30/dermatosis-nodular-aragon-nivel-i-3496922"
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "Asturias abre ferias y mercados a bovino de otras comunidades (Pola de Siero); desinsectación obligatoria de vehículos",
+      "lugar": "Asturias",
+      "url": "https://migijon.com/asturias-fin-restricciones-dermatosis-nodular-ferias-ganaderas"
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "Cantabria levanta las restricciones por dermatosis nodular; desinsectación obligatoria de vehículos de zonas no libres de vectores hasta el 31 de marzo",
+      "lugar": "Cantabria",
+      "url": "https://eldiariocantabria.publico.es/cantabria/cantabria-levanta-restricciones-dermatosis-nodular-mantiene-prevencion-marzo/20261228114028203854.html"
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "El Suroeste de Francia pasa a zona I de dermatosis nodular: movimientos de vacunados sin salvoconducto y exportación a toda la UE",
+      "lugar": "Francia",
+      "url": "https://hit-radio.fr/news/dermatose-nodulaire-contagieuse-les-restrictions-sanitaires-allegees-dans-le-sud-ouest-des-le-1er-janvier-6335"
+    },
+    {
+      "fecha": "2027-01-05",
+      "evento": "Primera subasta Global Dairy Trade del año",
+      "lugar": "Internacional",
+      "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/"
+    },
+    {
+      "fecha": "hasta el 31 ene 2027",
+      "evento": "Ayuda de hasta 20 c/l al gasóleo agrícola (devolución del impuesto de hidrocarburos)",
+      "lugar": "España",
+      "url": "https://www.agronewscastillayleon.com/ayuda-gasoleo-agricola-enero-2027"
+    }
+  ]
+}
